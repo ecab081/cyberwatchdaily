@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salt Typhoon Named as ARTEX AI Tool User: Defender Guide - CyberWatch Daily</title>
+<meta name="description" content="Microsoft says China's Salt Typhoon uses the ARTEX AI pentest framework. What is confirmed, what isn't, plus ATT&amp;CK mapping, KQL hunts and mitigations.">
+<link rel="canonical" href="https://cyberwatchdaily.net/blog/salt-typhoon-named-as-artex-ai-tool-user-defender-guide-2026-12-01.html">
+<meta property="og:title" content="Salt Typhoon Named as ARTEX AI Tool User: Defender Guide">
+<meta property="og:description" content="Microsoft Threat Intelligence says China's Salt Typhoon and Crystal Typhoon have added ARTEX, an AI-driven pentest framework, to their tooling. Microsoft ties no specific Salt Typhoon intrusion to the tool, but the detection and hardening lessons apply to every network. The tool compresses recon-to-privilege timelines to minutes, so human-speed response is no longer enough.">
+<meta property="og:url" content="https://cyberwatchdaily.net/blog/salt-typhoon-named-as-artex-ai-tool-user-defender-guide-2026-12-01.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CyberWatch Daily">
+<meta property="og:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Salt Typhoon Named as ARTEX AI Tool User: Defender Guide">
+<meta name="twitter:description" content="Microsoft Threat Intelligence says China's Salt Typhoon and Crystal Typhoon have added ARTEX, an AI-driven pentest framework, to their tooling. Microsoft ties no specific Salt Typhoon intrusion to the tool, but the detection and hardening lessons apply to every network. The tool compresses recon-to-privilege timelines to minutes, so human-speed response is no longer enough.">
+<meta name="twitter:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Salt Typhoon Named as ARTEX AI Tool User: Defender Guide","description":"Microsoft Threat Intelligence says China's Salt Typhoon and Crystal Typhoon have added ARTEX, an AI-driven pentest framework, to their tooling. Microsoft ties no specific Salt Typhoon intrusion to the tool, but the detection and hardening lessons apply to every network. The tool compresses recon-to-privilege timelines to minutes, so human-speed response is no longer enough.","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Person","name":"E. Cab","jobTitle":"Cybersecurity Analyst","url":"https://cyberwatchdaily.net/about.html"},"publisher":{"@type":"Organization","name":"CyberWatch Daily","url":"https://cyberwatchdaily.net"},"mainEntityOfPage":"https://cyberwatchdaily.net/blog/salt-typhoon-named-as-artex-ai-tool-user-defender-guide-2026-12-01.html"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6298202092368819" crossorigin="anonymous"></script>
+<style>
+:root{--bg:#080c0f;--bg2:#0d1317;--bg3:#121920;--surface:#161e26;--surface2:#1c2730;--border:rgba(0,255,136,0.12);--border2:rgba(0,255,136,0.25);--green:#00ff88;--green-dark:#003d1f;--text:#e0edd6;--text2:#7a9e8a;--text3:#3d5a47;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Sans",sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--green);text-decoration:none;}a:hover{text-decoration:underline;}
+header{border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;background:rgba(8,12,15,0.97);backdrop-filter:blur(12px);z-index:100;}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;}
+.logo{font-family:var(--mono);font-size:17px;font-weight:600;color:var(--green);display:flex;align-items:center;gap:8px;}
+.live-dot{width:7px;height:7px;background:var(--green);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+nav{display:flex;gap:1.5rem;font-family:var(--mono);font-size:12px;}nav a{color:var(--text2);}nav a:hover{color:var(--green);text-decoration:none;}
+.layout{max-width:1100px;margin:0 auto;padding:2rem;display:grid;grid-template-columns:1fr 280px;gap:2.5rem;}
+.back{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;color:var(--text3);margin-bottom:1.5rem;}
+.back:hover{color:var(--green);text-decoration:none;}
+.article-header{margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid var(--border);}
+.meta{display:flex;gap:10px;align-items:center;margin-bottom:1rem;flex-wrap:wrap;}
+.cat{font-family:var(--mono);font-size:10px;padding:3px 10px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);text-transform:uppercase;}
+.date{font-family:var(--mono);font-size:11px;color:var(--text3);}
+.rt{font-family:var(--mono);font-size:11px;color:var(--text3);}
+h1{font-family:var(--mono);font-size:clamp(20px,3vw,30px);font-weight:600;line-height:1.3;margin-bottom:1rem;}
+.excerpt{font-size:16px;color:var(--text2);line-height:1.8;padding:1.25rem 1.5rem;background:var(--bg2);border-left:3px solid var(--green);margin-bottom:1.5rem;}
+.author-byline{display:flex;align-items:center;gap:12px;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);margin-bottom:1.5rem;}
+.author-avatar-sm{width:40px;height:40px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-byline-info{font-size:13px;}
+.author-byline-name{color:var(--text);font-weight:500;}
+.author-byline-name a{color:var(--text);}.author-byline-name a:hover{color:var(--green);text-decoration:none;}
+.author-byline-title{color:var(--text3);font-family:var(--mono);font-size:11px;margin-top:2px;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem;}
+.content h2{font-family:var(--mono);font-size:19px;font-weight:500;margin:2.5rem 0 1rem;padding-bottom:0.5rem;border-bottom:1px solid var(--border);color:var(--text);}
+.content h3{font-family:var(--mono);font-size:15px;font-weight:500;margin:1.75rem 0 0.75rem;color:var(--green);}
+.content p{color:var(--text2);margin-bottom:1.4rem;line-height:1.85;font-size:15px;}
+.content ul,.content ol{color:var(--text2);padding-left:1.5rem;margin-bottom:1.4rem;font-size:15px;}
+.content li{margin-bottom:0.6rem;line-height:1.75;}
+.content strong{color:var(--text);font-weight:500;}
+.content em{color:var(--text2);font-style:italic;}
+.content a{color:var(--green);}
+.content pre{background:var(--bg2);border:1px solid var(--border);padding:1rem;overflow-x:auto;margin:0 0 1.4rem;}
+.content code{font-family:var(--mono);font-size:13px;color:var(--text);}
+.content blockquote{border-left:3px solid var(--green);padding:1rem 1.25rem;background:var(--bg2);margin:1.5rem 0;color:var(--text2);font-style:italic;}
+.author-bio-box{background:var(--bg2);border:1px solid var(--border);padding:1.5rem;margin:2.5rem 0;display:flex;gap:1.25rem;align-items:flex-start;}
+.author-bio-box .avatar{width:56px;height:56px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:18px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-bio-box h4{font-family:var(--mono);font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px;}
+.author-bio-box .role{font-family:var(--mono);font-size:11px;color:var(--green);margin-bottom:8px;}
+.author-bio-box p{color:var(--text2);font-size:13px;line-height:1.7;margin:0;}
+.cta{background:var(--bg2);border:1px solid var(--border2);padding:1.5rem;margin:2.5rem 0;}
+.cta p{color:var(--text2);font-size:14px;margin-bottom:1rem;line-height:1.7;}
+.cta-btn{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:600;padding:9px 20px;background:var(--green);color:#000;margin-right:8px;margin-bottom:6px;}
+.cta-btn:hover{background:#fff;text-decoration:none;}
+.sidebar{display:flex;flex-direction:column;gap:1.5rem;}
+.sc{background:var(--surface);border:1px solid var(--border);padding:1.25rem;}
+.st{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--text3);margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);}
+.tl{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:13px;}
+.tl:last-child{border-bottom:none;padding-bottom:0;}
+.tb{font-family:var(--mono);font-size:10px;padding:2px 6px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);}
+.nb{width:100%;background:var(--green);color:#000;font-family:var(--mono);font-size:12px;font-weight:600;padding:10px;border:none;cursor:pointer;}
+.nb:hover{background:#fff;}
+footer{border-top:1px solid var(--border);padding:1.5rem 2rem;margin-top:2rem;}
+.fi{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.fl{font-family:var(--mono);font-size:14px;color:var(--green);}
+.fli{display:flex;gap:1rem;font-family:var(--mono);font-size:11px;}
+.fli a{color:var(--text3);}.fli a:hover{color:var(--green);text-decoration:none;}
+.fc{font-family:var(--mono);font-size:11px;color:var(--text3);}
+@media(max-width:768px){.layout{grid-template-columns:1fr;}.sidebar{display:none;}nav{display:none;}}
+</style>
+</head>
+<body>
+
+<header><div class="header-inner">
+<a href="/" class="logo"><div class="live-dot"></div>[CyberWatch Daily]</a>
+<nav>
+  <a href="/">News</a>
+  <a href="/blog/">Blog</a>
+  <a href="/tools.html">Tools</a>
+  <a href="/best-vpn-2026.html">VPN Guide</a>
+  <a href="/#newsletter">Newsletter</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</nav>
+</div></header>
+
+<div class="layout">
+<article>
+<a href="/blog/" class="back">← Back to Blog</a>
+<div class="article-header">
+<div class="meta"><span class="cat">Threat Analysis</span><span class="date">December 1, 2026</span><span class="rt">10 min read</span></div>
+<h1>Salt Typhoon Named as ARTEX AI Tool User: Defender Guide</h1>
+<div class="excerpt">Microsoft Threat Intelligence says China's Salt Typhoon and Crystal Typhoon have added ARTEX, an AI-driven pentest framework, to their tooling. Microsoft ties no specific Salt Typhoon intrusion to the tool, but the detection and hardening lessons apply to every network. The tool compresses recon-to-privilege timelines to minutes, so human-speed response is no longer enough.</div>
+<div class="author-byline">
+  <div class="author-avatar-sm">EC</div>
+  <div class="author-byline-info">
+    <div class="author-byline-name"><a href="/about.html">E. Cab</a></div>
+    <div class="author-byline-title">Cybersecurity Analyst · CyberWatch Daily</div>
+  </div>
+</div>
+<div class="tags"><span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">Salt Typhoon</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">ARTEX</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">Microsoft Threat Intelligence</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">AI-powered attacks</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">Threat Hunting</span></div>
+</div>
+<div class="content">
+<p>Microsoft Threat Intelligence has named Salt Typhoon, the China-linked espionage group best known for compromising US telecom carriers, as one of six actors using ARTEX, an agentic AI penetration-testing framework. The headline is alarming, but the underlying facts are narrower and more useful to defenders than the framing suggests. This article separates what is confirmed from what is not, and turns Microsoft's published guidance into hunts and controls.</p>
+
+<h2>What happened</h2>
+<p>On November 25, 2026, Microsoft published a report titled "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse." It states that ARTEX has been abused by Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon to speed up existing workflows in network reconnaissance, credential attacks and web application exploitation. The Record from Recorded Future News covered it the same day, leading with the two Chinese state-backed groups.</p>
+<p>Key points from the public record:</p>
+<ul>
+<li><strong>ARTEX is new.</strong> It was released in July 2026 as an open-source, Go-based framework. Reporting based on the FBI advisory says the developer pulled it from GitHub in October, but forks, archived copies, localized versions and a commercial edition called ARTEX PRO remain available.</li>
+<li><strong>The FBI already warned about it.</strong> FBI FLASH-20261113-001 (TLP:CLEAR, November 13, 2026) says multiple actors have weaponized ARTEX since at least August 2026. It describes some intrusions going from initial targeting to privileged access in under three hours, and it carries IOCs and ATT&amp;CK mappings. Per secondary coverage, it cites no CVEs.</li>
+<li><strong>Microsoft had published earlier campaign reports.</strong> A November 5 Microsoft post described ARTEX searching GitHub for exposed OAuth application secrets. The Record also notes Microsoft previously linked ARTEX to a Chinese state-backed supply chain attack on ConnectWise.</li>
+</ul>
+
+<h3>What is not confirmed</h3>
+<p>Several outlets that reviewed Microsoft's post report that it describes no specific Salt Typhoon or Crystal Typhoon campaign, victim or intrusion. Salt Typhoon appears in the list of actors, and the workflow descriptions apply to the groups collectively. Microsoft also did not attribute a reported breach of a shared analysis system used by US intelligence agencies to any of the six groups. The attribution is Microsoft's own, based on its telemetry. Public reporting does not confirm how Salt Typhoon uses the tool, how many victims are involved, or whether its telecom-focused operations have changed.</p>
+<p>Treat "Salt Typhoon is using ARTEX" as a capability statement, not a case file.</p>
+
+<h2>Who is affected</h2>
+<p>There is no vulnerable product, version or patch here. ARTEX is an attacker tool, and no CVE has been assigned to it. The exposure is whatever the tool is pointed at.</p>
+<ul>
+<li><strong>Sectors:</strong> The FBI advisory lists financial, government, technology, defense, healthcare and other sectors, and secondary coverage also mentions telecom providers and law firms. Salt Typhoon's history makes telecom and government networks the obvious concern, but Microsoft has not said it is targeting them with ARTEX.</li>
+<li><strong>Asset types:</strong> The FBI says the tool finds weaknesses most reliably in partner portals, employee-facing applications, legacy services and third-party integrations, meaning systems with unclear ownership.</li>
+<li><strong>Identity and cloud environments:</strong> Microsoft's observed capabilities include Kerberoasting, Microsoft Graph reconnaissance, web shell upload and exposed-secret abuse. Microsoft cited one case in which an agent went from a leaked GitHub secret to Azure Key Vault in about five minutes. Another Microsoft-reported Storm-0940 campaign involved more than 151,000 failed sign-ins, peaking near 2,900 attempts per minute.</li>
+<li><strong>Scale:</strong> No victim count is public. Bridewell's research team counts 2,269 live, exposed servers matching 23 agentic offensive tool families across nearly 60 countries, with ARTEX roughly two-thirds of them. That is a vendor estimate of attacker infrastructure, not a victim count.</li>
+</ul>
+
+<h2>How the attack works</h2>
+<p>ARTEX has no AI model of its own. It connects to external large language models, and the FBI lists Claude, GPT, DeepSeek, GLM, Grok and Kimi as backends operators have used. A planner assigns goals to worker agents, which run ordinary shell-based tools such as nuclei, httpx, katana, ffuf and sqlmap, and share findings in a common graph. Microsoft's central point is that ARTEX introduces no new techniques. It runs familiar ones at machine speed, and depending on configuration and target defenses it can go from reconnaissance to persistent privileged access in minutes.</p>
+
+<h3>Observed techniques (ATT&amp;CK mapping)</h3>
+<p>Only techniques supported by Microsoft's and the FBI's descriptions are mapped. Microsoft itself lists Kerberoasting. The remaining mappings are the analyst's reading of the described behavior.</p>
+<ul>
+<li><strong>T1595.002 Active Scanning: Vulnerability Scanning</strong> &ndash; scanner-driven sweeps of internet-facing assets.</li>
+<li><strong>T1593.003 Search Open Websites/Domains: Code Repositories</strong> &ndash; searching public repositories for exposed secrets.</li>
+<li><strong>T1190 Exploit Public-Facing Application</strong> &ndash; web application exploitation.</li>
+<li><strong>T1505.003 Server Software Component: Web Shell</strong> &ndash; Microsoft lists web shell upload, and web servers spawning shells are a documented signal.</li>
+<li><strong>T1558.003 Steal or Forge Kerberos Tickets: Kerberoasting</strong> &ndash; run by agents in compromised domains, per Microsoft.</li>
+<li><strong>T1003.006 OS Credential Dumping: DCSync</strong> &ndash; reported by Google and Mandiant responders in ARTEX cases, according to SOCRadar's summary. It is not attributed to Salt Typhoon.</li>
+<li><strong>T1110 Brute Force</strong> &ndash; the high-volume sign-in attempts in the Storm-0940 campaign.</li>
+</ul>
+
+<h3>Indicators</h3>
+<ul>
+<li><strong>User agents (Microsoft):</strong> <code>artex-enrich/*</code> is sent in a short GET request to each newly discovered web asset. The request does not follow redirects and reads only enough of the response to extract the page title. <code>norma/*</code> is sent by agents using their built-in web-fetch tool. Third-party research also reports <code>artex-enrich/1.0</code>, <code>norma/0.4</code> and, in real intrusions, <code>artex-pentest/1.0</code>.</li>
+<li><strong>Defender detection name:</strong> Microsoft Defender Antivirus flags the tool as <code>Behavior:Win64/ArtexAI</code>.</li>
+<li><strong>IP and C2 IOCs:</strong> The FBI FLASH includes IPs and infrastructure, but this article does not reproduce them. Pull them from the advisory itself (IC3 CSA 2026-261113). No Salt Typhoon-specific IOCs have been published.</li>
+<li><strong>Caveat:</strong> Microsoft says operators vary IPs and user agents to defeat signature matching. Treat these strings as a quick win, not a defense.</li>
+</ul>
+
+<h2>Detection guidance for defenders</h2>
+<p>Microsoft says behavior is the durable signal. It describes three kinds of evidence: default tool strings, rapid bursts of varied requests with repeated technique changes, and fast progression between attack stages. On hosts, it points to web servers launching shells or download tools, new scripts in web folders, and rapid reads of secrets, private keys and cloud credential files.</p>
+
+<h3>What to hunt</h3>
+<ul>
+<li>Web, WAF, proxy and sign-in logs for the two user agent strings, over at least the period since August 2026.</li>
+<li>Single sources cycling through three or more unrelated user agent families within a minute, a pattern reported by third-party researchers.</li>
+<li>New accounts registered on your applications, then sign-ins from several sessions. Elastic reports ARTEX agents register and share their own test accounts.</li>
+<li>OAuth apps or service principals calling Microsoft Graph from networks never seen before, especially after a secret was exposed in a repository.</li>
+<li>Kerberoasting (event 4769 with RC4 encryption and a burst of distinct SPNs from one account), DCSync-style replication requests from non-DC hosts, and mass LAPS or Key Vault reads.</li>
+<li>Azure control-plane "capability probing," such as rapid deployment validation sweeps or test blobs written and deleted within a fraction of a second, per third-party analysis of Microsoft's data.</li>
+<li>Any ARTEX console listening on your own hosts, which would indicate an internal operator or a compromised box.</li>
+</ul>
+
+<h3>Example hunting queries</h3>
+<p>Query 1 finds sign-in activity using the two published ARTEX user agent strings (KQL, Microsoft Entra sign-in logs):</p>
+<pre><code>SigninLogs
+| where TimeGenerated &gt; ago(30d)
+| where UserAgent has_any ("artex-enrich", "artex-pentest") or UserAgent startswith "norma/"
+| summarize Attempts=count(), Users=dcount(UserPrincipalName), Failures=countif(ResultType != 0)
+    by IPAddress, UserAgent, AppDisplayName
+| order by Attempts desc</code></pre>
+<p>Query 2 finds machine-speed scanning that ignores user agent strings: one source IP hitting your IIS front end with many paths and several user agent families in a single minute.</p>
+<pre><code>W3CIISLog
+| where TimeGenerated &gt; ago(7d)
+| summarize Reqs=count(), UAFamilies=dcount(csUserAgent), Paths=dcount(csUriStem),
+    Statuses=dcount(scStatus) by cIP, bin(TimeGenerated, 1m)
+| where UAFamilies &gt;= 3 and Reqs &gt; 100 and Paths &gt; 50
+| order by Reqs desc</code></pre>
+<p>Adjust the table and column names for your WAF, reverse proxy or CDN logs. Tune the thresholds against a baseline, since legitimate vulnerability scanners and uptime monitors will also trip them. Third-party write-ups note that Microsoft's existing Defender alerts can fire on unrelated activity, so a cluster of alerts on one asset or identity within minutes is a lead, not proof of ARTEX.</p>
+<p>Correlation matters more than any single rule. A web-tier scan, a new account registration, a Graph call from a new network and a Kerberos burst within an hour should be escalated even if no IOC matches.</p>
+
+<h2>Mitigation and response</h2>
+<p>Microsoft's guidance centers on reducing internet-facing exposure, securing credentials and secrets, limiting lateral movement and enabling automatic attack disruption. In priority order:</p>
+<ol>
+<li><strong>Sweep for exposed secrets now.</strong> Scan your GitHub organization and developer accounts for OAuth client secrets, API keys, tokens and cloud credentials. Rotate anything found. The reported five-minute secret-to-Key-Vault path leaves no time for slow rotation after the fact. Remove standing secrets in favor of managed identities where possible.</li>
+<li><strong>Inventory and shrink the external attack surface.</strong> Prioritize partner portals, employee-facing apps, legacy services and third-party integrations, the areas the FBI says are most reliably exploited. Patch or retire anything old, and put orphaned systems under an owner.</li>
+<li><strong>Harden identity.</strong> Enforce phishing-resistant MFA, block legacy authentication, and apply conditional access to workload identities. Rate-limit and alert on sign-in bursts, since the Storm-0940 campaign reached about 2,900 attempts per minute.</li>
+<li><strong>Cut Active Directory paths.</strong> Move service accounts to gMSAs with long random passwords, enforce AES for Kerberos, and restrict replication rights. Audit LAPS read permissions and resource-based constrained delegation.</li>
+<li><strong>Turn on automated containment.</strong> Enable automatic attack disruption in Defender XDR and verify Defender for Identity sensors cover all domain controllers. Human triage cannot keep up with a three-hour intrusion.</li>
+<li><strong>Review third-party app consent and supply chain access.</strong> The ConnectWise episode shows downstream tenant exposure. Remove over-permissioned apps and review vendor access to your Microsoft 365 environment.</li>
+<li><strong>If you find a hit:</strong> Isolate the host or identity, revoke sessions and refresh tokens, rotate the secrets the agent could have read (including Key Vault contents and the krbtgt key if DCSync is suspected), and review the full timeline, since the agent will have probed far more than it used. Report to the FBI (IC3) or CISA.</li>
+</ol>
+<p>Blocking the IPs from the FBI FLASH is reasonable but low-value on its own.</p>
+
+<h2>What individuals should do</h2>
+<p>This story is about organizational networks, not consumer devices, and no end-user action is specific to it. Developers and admins are the exception. Do not commit secrets to repositories, including private ones that might later be made public, and revoke any key you accidentally pushed immediately.</p>
+
+<h2>FAQ</h2>
+<h3>Is there a CVE or patch for ARTEX?</h3>
+<p>No. ARTEX is an attack framework, not a vulnerable product. Secondary coverage of the FBI advisory says it cites no CVEs. The tool exploits existing weaknesses such as exposed secrets, weak identity controls and unpatched internet-facing systems.</p>
+<h3>Does this prove Salt Typhoon has breached new victims with ARTEX?</h3>
+<p>No. Microsoft names Salt Typhoon as an ARTEX user but, according to reviewing outlets, describes no specific Salt Typhoon campaign or victim. The finding is that the group has the capability and has integrated it.</p>
+<h3>Can we just block the user agent strings?</h3>
+<p>It is worth doing, but it will not be enough. Microsoft says operators change user agents and source IPs, so behavioral detection of burst traffic, rapid stage progression and credential-store access is the more reliable approach.</p>
+
+<h2>Bottom line</h2>
+<p>The Salt Typhoon label is the attention-getter, but the operational point is that AI-orchestrated tradecraft is now in the hands of multiple state and criminal actors, with the FBI and Microsoft both reporting minutes-to-hours intrusion timelines. Nothing here requires new detections, but it does require old gaps (exposed secrets, Kerberoastable service accounts, orphaned web assets) to be closed before the tool finds them. Defenders should not over-read the Salt Typhoon link until Microsoft or government agencies tie the group to a specific operation.</p>
+<p style="font-family:var(--mono);font-size:12px;color:var(--text3);margin-top:2rem;padding-top:1rem;border-top:1px solid var(--border);">Original reporting: <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE5fTzRPVmxMSk9Ua2tyb2s0a05sVVJuS280ZDU0dkZOVnFIbm91TkNaT0NvSHAxRHdlUGFENlI3bGRsbHNQSVQ0U0FRQm1mU0NpejlQcFJWd2hmWUVmaTVMdm9nTmg5Z3lyTkxzSF81aWh3cjdjRHFsY0hGTVU?oc=5" target="_blank" rel="nofollow noopener">The Record from Recorded Future News</a></p>
+</div>
+
+<div class="author-bio-box">
+  <div class="avatar">EC</div>
+  <div>
+    <h4><a href="/about.html" style="color:var(--text);text-decoration:none;">E. Cab</a></h4>
+    <div class="role">Cybersecurity Analyst, CyberWatch Daily</div>
+    <p>Cybersecurity professional with hands-on experience in defensive operations, threat intelligence, and incident response. Covers ransomware, phishing, nation-state threats, and practical security guidance for individuals and organizations.</p>
+  </div>
+</div>
+
+<div class="cta">
+<p><strong>Protect yourself with tools recommended by cybersecurity professionals:</strong><br>
+The tools below are independently selected based on security audits, transparency, and real-world effectiveness.</p>
+<a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" rel="noopener" class="cta-btn">Get NordVPN — 70% Off</a>
+<a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" rel="noopener" class="cta-btn">Try NordPass Free</a>
+<a href="https://bitwarden.com" target="_blank" rel="noopener" class="cta-btn">Try Bitwarden Free</a>
+</div>
+</article>
+
+<aside class="sidebar">
+<div class="sc"><div class="st">Daily Newsletter</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:1rem;line-height:1.6;">Get daily threat intelligence delivered to your inbox every morning. Free, no spam.</p>
+<button class="nb" onclick="window.open('https://cyberwatchdaily.beehiiv.com/subscribe','_blank')">Subscribe Free →</button>
+</div>
+<div class="sc"><div class="st">About the Author</div>
+<p style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:0.75rem;"><strong style="color:var(--text);">E. Cab</strong> is a cybersecurity analyst covering threat intelligence, ransomware, and defensive operations.</p>
+<a href="/about.html" style="font-family:var(--mono);font-size:12px;color:var(--green);">Read full bio →</a>
+</div>
+<div class="sc"><div class="st">Recommended Tools</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordVPN</div><div style="font-size:11px;color:var(--text3);">Best-in-class VPN protection</div></div><a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" class="tb">70% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordPass</div><div style="font-size:11px;color:var(--text3);">Secure password manager</div></div><a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Bitwarden</div><div style="font-size:11px;color:var(--text3);">Open-source vault</div></div><a href="https://bitwarden.com" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">DeleteMe</div><div style="font-size:11px;color:var(--text3);">Remove your data</div></div><a href="https://joindeleteme.com/refer?coupon=DELETEME10" target="_blank" class="tb">10% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Aura</div><div style="font-size:11px;color:var(--text3);">Identity protection</div></div><a href="https://www.aura.com/" target="_blank" class="tb">Try Free</a></div>
+</div>
+<div class="sc"><div class="st">Security Hardware</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5 NFC</div><div style="font-size:11px;color:var(--text3);">Best hardware security key</div></div><a href="https://www.amazon.com/dp/B08DHL1YDL?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5C NFC</div><div style="font-size:11px;color:var(--text3);">USB-C + NFC version</div></div><a href="https://www.amazon.com/dp/B08F5D5X7T?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Privacy Screen</div><div style="font-size:11px;color:var(--text3);">Anti-spy laptop filter</div></div><a href="https://www.amazon.com/s?k=privacy+screen+filter+laptop&tag=cyberwatchdai-20" target="_blank" class="tb">Shop →</a></div>
+</div>
+</aside>
+</div>
+
+<footer><div class="fi">
+<div class="fl">[CyberWatch Daily]</div>
+<div class="fli">
+  <a href="/">Home</a>
+  <a href="/blog/">Blog</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+  <a href="/privacy-policy.html">Privacy</a>
+</div>
+<div class="fc">© 2026 CyberWatch Daily · cyberwatchdaily.net</div>
+</div></footer>
+
+</body>
+</html>
