@@ -1,18 +1,20 @@
 {
-  "checkedAt": "2026-11-23T22:42:25.777Z",
+  "checkedAt": "2026-12-01T00:07:48.543Z",
   "error": null,
   "deadSources": [
-    "CoinDesk"
+    "CoinDesk",
+    "Andreas Antonopoulos",
+    "Post-Quantum Migration"
   ],
   "onFallback": [
     "Dark Reading",
     "Crypto Exploits & Hacks"
   ],
   "postClassification": {
-    "cybersecurity": 51,
-    "crypto": 35,
-    "quantum": 60,
-    "ai": 25,
+    "cybersecurity": 57,
+    "crypto": 30,
+    "quantum": 56,
+    "ai": 21,
     "nationstate": 28
   },
   "sources": [
@@ -67,7 +69,7 @@
     {
       "name": "CoinTelegraph",
       "domain": "crypto",
-      "rawCount": 4,
+      "rawCount": 5,
       "type": "html"
     },
     {
@@ -145,7 +147,7 @@
       "domain": "crypto",
       "url": "https://news.google.com/rss/search?q=%22Andreas+Antonopoulos%22+bitcoin+crypto+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 1,
+      "rawCount": 0,
       "type": "rss"
     },
     {
@@ -201,7 +203,7 @@
       "domain": "quantum",
       "url": "https://news.google.com/rss/search?q=%22post-quantum%22+OR+%22PQC%22+cryptography+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 6,
+      "rawCount": 0,
       "type": "rss"
     },
     {
@@ -297,7 +299,7 @@
       "domain": "nationstate",
       "url": "https://news.google.com/rss/search?q=CISA+advisory+%22nation-state%22+OR+%22state-sponsored%22+cyberattack+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 1,
+      "rawCount": 2,
       "type": "rss"
     },
     {
@@ -305,7 +307,7 @@
       "domain": "cybersecurity",
       "url": "https://therecord.media/feed/",
       "usedFallback": false,
-      "rawCount": 4,
+      "rawCount": 5,
       "type": "rss"
     },
     {
@@ -313,7 +315,7 @@
       "domain": "nationstate",
       "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
       "usedFallback": false,
-      "rawCount": 3,
+      "rawCount": 2,
       "type": "rss"
     },
     {
