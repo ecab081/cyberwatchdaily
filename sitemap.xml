@@ -228,4 +228,10 @@
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://cyberwatchdaily.net/blog/vcenter-cve-2026-123903-second-98-auth-bypass-in-five-days-2026-12-03.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

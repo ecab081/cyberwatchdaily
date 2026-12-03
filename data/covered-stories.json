@@ -103,5 +103,12 @@
     "title": "Salt Typhoon Named as ARTEX AI Tool User: Defender Guide",
     "storyTitle": "Microsoft: China’s Salt Typhoon hackers are using Artex",
     "storyUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fTzRPVmxMSk9Ua2tyb2s0a05sVVJuS280ZDU0dkZOVnFIbm91TkNaT0NvSHAxRHdlUGFENlI3bGRsbHNQSVQ0U0FRQm1mU0NpejlQcFJWd2hmWUVmaTVMdm9nTmg5Z3lyTkxzSF81aWh3cjdjRHFsY0hGTVU?oc=5"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "vcenter-cve-2026-123903-second-98-auth-bypass-in-five-days-2026-12-03",
+    "title": "vCenter CVE-2026-123903: Second 9.8 Auth Bypass in Five Days",
+    "storyTitle": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+    "storyUrl": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
   }
 ]
