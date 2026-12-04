@@ -110,5 +110,12 @@
     "title": "vCenter CVE-2026-123903: Second 9.8 Auth Bypass in Five Days",
     "storyTitle": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
     "storyUrl": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "artex-ai-pentest-tool-flaws-targets-can-hijack-its-agent-2026-12-04",
+    "title": "ARTEX AI Pentest Tool Flaws: Targets Can Hijack Its Agent",
+    "storyTitle": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "storyUrl": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
   }
 ]
