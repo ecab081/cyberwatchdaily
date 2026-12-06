@@ -15,7 +15,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Primary trigger is the VPS cron (workflow_dispatch). GitHub's own
+  # schedule is a late backup: skip it if a dispatched run already
+  # succeeded (or is still running) today, Eastern time.
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          today=$(TZ=America/New_York date +%F)
+          start=$(date -u -d @"$(TZ=America/New_York date -d "$today 00:00" +%s)" +%Y-%m-%dT%H:%M:%SZ)
+          wf=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}" --jq .workflow_id)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/$wf/runs?event=workflow_dispatch&created=>=$start&per_page=50" \
+                --jq '[.workflow_runs[] | select(.conclusion=="success" or .status!="completed")] | length')
+          if [ "$n" -gt 0 ]; then
+            echo "Already ran today via dispatch ($n run(s)) - skipping late scheduled run."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   check:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
