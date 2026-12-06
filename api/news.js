@@ -64,12 +64,6 @@ const SOURCES = [
     domain: 'crypto',
     isArticle: (url) => /^https:\/\/decrypt\.co\/\d+\/[a-z0-9-]+(?:\?.*)?$/.test(url),
   },
-  {
-    name: 'CoinDesk',
-    url: 'https://www.coindesk.com/tag/security/',
-    domain: 'crypto',
-    isArticle: (url) => /^https:\/\/www\.coindesk\.com\/[a-z]+\/\d{4}\/\d{2}\/\d{2}\/.+(?:\?.*)?$/i.test(url),
-  },
 
   // ── Quantum Computing Sources ─────────────────────────────────────
   {
