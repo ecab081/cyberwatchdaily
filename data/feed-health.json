@@ -1,8 +1,7 @@
 {
-  "checkedAt": "2026-12-06T16:23:19.564Z",
+  "checkedAt": "2026-12-06T16:42:41.255Z",
   "error": null,
   "deadSources": [
-    "CoinDesk",
     "LLM Security",
     "Nation-State Advisories",
     "Mandiant / Google Threat Intelligence"
@@ -13,8 +12,8 @@
   ],
   "postClassification": {
     "cybersecurity": 53,
-    "crypto": 31,
-    "quantum": 70,
+    "crypto": 30,
+    "quantum": 71,
     "ai": 21,
     "nationstate": 24
   },
@@ -77,12 +76,6 @@
       "name": "Decrypt",
       "domain": "crypto",
       "rawCount": 5,
-      "type": "html"
-    },
-    {
-      "name": "CoinDesk",
-      "domain": "crypto",
-      "rawCount": 0,
       "type": "html"
     },
     {
