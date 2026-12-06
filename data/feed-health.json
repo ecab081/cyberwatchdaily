@@ -1,21 +1,22 @@
 {
-  "checkedAt": "2026-12-01T00:07:48.543Z",
+  "checkedAt": "2026-12-06T16:23:19.564Z",
   "error": null,
   "deadSources": [
     "CoinDesk",
-    "Andreas Antonopoulos",
-    "Post-Quantum Migration"
+    "LLM Security",
+    "Nation-State Advisories",
+    "Mandiant / Google Threat Intelligence"
   ],
   "onFallback": [
     "Dark Reading",
     "Crypto Exploits & Hacks"
   ],
   "postClassification": {
-    "cybersecurity": 57,
-    "crypto": 30,
-    "quantum": 56,
+    "cybersecurity": 53,
+    "crypto": 31,
+    "quantum": 70,
     "ai": 21,
-    "nationstate": 28
+    "nationstate": 24
   },
   "sources": [
     {
@@ -147,7 +148,7 @@
       "domain": "crypto",
       "url": "https://news.google.com/rss/search?q=%22Andreas+Antonopoulos%22+bitcoin+crypto+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 0,
+      "rawCount": 5,
       "type": "rss"
     },
     {
@@ -203,7 +204,7 @@
       "domain": "quantum",
       "url": "https://news.google.com/rss/search?q=%22post-quantum%22+OR+%22PQC%22+cryptography+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 0,
+      "rawCount": 6,
       "type": "rss"
     },
     {
@@ -251,7 +252,7 @@
       "domain": "ai",
       "url": "https://news.google.com/rss/search?q=%22LLM+security%22+OR+%22AI+model%22+jailbreak+vulnerability+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 1,
+      "rawCount": 0,
       "type": "rss"
     },
     {
@@ -299,7 +300,7 @@
       "domain": "nationstate",
       "url": "https://news.google.com/rss/search?q=CISA+advisory+%22nation-state%22+OR+%22state-sponsored%22+cyberattack+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 2,
+      "rawCount": 0,
       "type": "rss"
     },
     {
@@ -315,7 +316,7 @@
       "domain": "nationstate",
       "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
       "usedFallback": false,
-      "rawCount": 2,
+      "rawCount": 0,
       "type": "rss"
     },
     {
