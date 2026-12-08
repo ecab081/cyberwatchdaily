@@ -240,4 +240,10 @@
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://cyberwatchdaily.net/blog/artex-ai-attacks-react2keys-nvidia-cve-2026-47597-explained-2026-12-08.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
