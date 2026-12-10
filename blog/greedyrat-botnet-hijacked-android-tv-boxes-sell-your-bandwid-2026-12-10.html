@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreedyRat Botnet: Hijacked Android TV Boxes Sell Your Bandwidth - CyberWatch Daily</title>
+<meta name="description" content="GreedyRat botnet hijacks Android TV boxes (T95MAX, MXQ PRO, HK1 RBOX) to resell bandwidth and rent cloud phones. IOCs, hunting queries and mitigation steps.">
+<link rel="canonical" href="https://cyberwatchdaily.net/blog/greedyrat-botnet-hijacked-android-tv-boxes-sell-your-bandwid-2026-12-10.html">
+<meta property="og:title" content="GreedyRat Botnet: Hijacked Android TV Boxes Sell Your Bandwidth">
+<meta property="og:description" content="QiAnXin's XLab has documented GreedyRat, a Go-based Android botnet that runs six to eight bandwidth-sharing apps on cheap TV boxes and rents the same hardware out as cloud phones. XLab estimates more than 100,000 daily active nodes, and the boxes often arrive pre-infected. Defenders should care because a box like this puts a proxy exit node, with remote command capability, inside a home or small-office network.">
+<meta property="og:url" content="https://cyberwatchdaily.net/blog/greedyrat-botnet-hijacked-android-tv-boxes-sell-your-bandwid-2026-12-10.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CyberWatch Daily">
+<meta property="og:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GreedyRat Botnet: Hijacked Android TV Boxes Sell Your Bandwidth">
+<meta name="twitter:description" content="QiAnXin's XLab has documented GreedyRat, a Go-based Android botnet that runs six to eight bandwidth-sharing apps on cheap TV boxes and rents the same hardware out as cloud phones. XLab estimates more than 100,000 daily active nodes, and the boxes often arrive pre-infected. Defenders should care because a box like this puts a proxy exit node, with remote command capability, inside a home or small-office network.">
+<meta name="twitter:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GreedyRat Botnet: Hijacked Android TV Boxes Sell Your Bandwidth","description":"QiAnXin's XLab has documented GreedyRat, a Go-based Android botnet that runs six to eight bandwidth-sharing apps on cheap TV boxes and rents the same hardware out as cloud phones. XLab estimates more than 100,000 daily active nodes, and the boxes often arrive pre-infected. Defenders should care because a box like this puts a proxy exit node, with remote command capability, inside a home or small-office network.","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@type":"Person","name":"E. Cab","jobTitle":"Cybersecurity Analyst","url":"https://cyberwatchdaily.net/about.html"},"publisher":{"@type":"Organization","name":"CyberWatch Daily","url":"https://cyberwatchdaily.net"},"mainEntityOfPage":"https://cyberwatchdaily.net/blog/greedyrat-botnet-hijacked-android-tv-boxes-sell-your-bandwid-2026-12-10.html"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6298202092368819" crossorigin="anonymous"></script>
+<style>
+:root{--bg:#080c0f;--bg2:#0d1317;--bg3:#121920;--surface:#161e26;--surface2:#1c2730;--border:rgba(0,255,136,0.12);--border2:rgba(0,255,136,0.25);--green:#00ff88;--green-dark:#003d1f;--text:#e0edd6;--text2:#7a9e8a;--text3:#3d5a47;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Sans",sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--green);text-decoration:none;}a:hover{text-decoration:underline;}
+header{border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;background:rgba(8,12,15,0.97);backdrop-filter:blur(12px);z-index:100;}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;}
+.logo{font-family:var(--mono);font-size:17px;font-weight:600;color:var(--green);display:flex;align-items:center;gap:8px;}
+.live-dot{width:7px;height:7px;background:var(--green);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+nav{display:flex;gap:1.5rem;font-family:var(--mono);font-size:12px;}nav a{color:var(--text2);}nav a:hover{color:var(--green);text-decoration:none;}
+.layout{max-width:1100px;margin:0 auto;padding:2rem;display:grid;grid-template-columns:1fr 280px;gap:2.5rem;}
+.back{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;color:var(--text3);margin-bottom:1.5rem;}
+.back:hover{color:var(--green);text-decoration:none;}
+.article-header{margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid var(--border);}
+.meta{display:flex;gap:10px;align-items:center;margin-bottom:1rem;flex-wrap:wrap;}
+.cat{font-family:var(--mono);font-size:10px;padding:3px 10px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);text-transform:uppercase;}
+.date{font-family:var(--mono);font-size:11px;color:var(--text3);}
+.rt{font-family:var(--mono);font-size:11px;color:var(--text3);}
+h1{font-family:var(--mono);font-size:clamp(20px,3vw,30px);font-weight:600;line-height:1.3;margin-bottom:1rem;}
+.excerpt{font-size:16px;color:var(--text2);line-height:1.8;padding:1.25rem 1.5rem;background:var(--bg2);border-left:3px solid var(--green);margin-bottom:1.5rem;}
+.author-byline{display:flex;align-items:center;gap:12px;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);margin-bottom:1.5rem;}
+.author-avatar-sm{width:40px;height:40px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-byline-info{font-size:13px;}
+.author-byline-name{color:var(--text);font-weight:500;}
+.author-byline-name a{color:var(--text);}.author-byline-name a:hover{color:var(--green);text-decoration:none;}
+.author-byline-title{color:var(--text3);font-family:var(--mono);font-size:11px;margin-top:2px;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem;}
+.content h2{font-family:var(--mono);font-size:19px;font-weight:500;margin:2.5rem 0 1rem;padding-bottom:0.5rem;border-bottom:1px solid var(--border);color:var(--text);}
+.content h3{font-family:var(--mono);font-size:15px;font-weight:500;margin:1.75rem 0 0.75rem;color:var(--green);}
+.content p{color:var(--text2);margin-bottom:1.4rem;line-height:1.85;font-size:15px;}
+.content ul,.content ol{color:var(--text2);padding-left:1.5rem;margin-bottom:1.4rem;font-size:15px;}
+.content li{margin-bottom:0.6rem;line-height:1.75;}
+.content strong{color:var(--text);font-weight:500;}
+.content em{color:var(--text2);font-style:italic;}
+.content a{color:var(--green);}
+.content pre{background:var(--bg2);border:1px solid var(--border);padding:1rem;overflow-x:auto;margin:0 0 1.4rem;}
+.content code{font-family:var(--mono);font-size:13px;color:var(--text);}
+.content blockquote{border-left:3px solid var(--green);padding:1rem 1.25rem;background:var(--bg2);margin:1.5rem 0;color:var(--text2);font-style:italic;}
+.author-bio-box{background:var(--bg2);border:1px solid var(--border);padding:1.5rem;margin:2.5rem 0;display:flex;gap:1.25rem;align-items:flex-start;}
+.author-bio-box .avatar{width:56px;height:56px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:18px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-bio-box h4{font-family:var(--mono);font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px;}
+.author-bio-box .role{font-family:var(--mono);font-size:11px;color:var(--green);margin-bottom:8px;}
+.author-bio-box p{color:var(--text2);font-size:13px;line-height:1.7;margin:0;}
+.cta{background:var(--bg2);border:1px solid var(--border2);padding:1.5rem;margin:2.5rem 0;}
+.cta p{color:var(--text2);font-size:14px;margin-bottom:1rem;line-height:1.7;}
+.cta-btn{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:600;padding:9px 20px;background:var(--green);color:#000;margin-right:8px;margin-bottom:6px;}
+.cta-btn:hover{background:#fff;text-decoration:none;}
+.sidebar{display:flex;flex-direction:column;gap:1.5rem;}
+.sc{background:var(--surface);border:1px solid var(--border);padding:1.25rem;}
+.st{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--text3);margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);}
+.tl{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:13px;}
+.tl:last-child{border-bottom:none;padding-bottom:0;}
+.tb{font-family:var(--mono);font-size:10px;padding:2px 6px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);}
+.nb{width:100%;background:var(--green);color:#000;font-family:var(--mono);font-size:12px;font-weight:600;padding:10px;border:none;cursor:pointer;}
+.nb:hover{background:#fff;}
+footer{border-top:1px solid var(--border);padding:1.5rem 2rem;margin-top:2rem;}
+.fi{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.fl{font-family:var(--mono);font-size:14px;color:var(--green);}
+.fli{display:flex;gap:1rem;font-family:var(--mono);font-size:11px;}
+.fli a{color:var(--text3);}.fli a:hover{color:var(--green);text-decoration:none;}
+.fc{font-family:var(--mono);font-size:11px;color:var(--text3);}
+@media(max-width:768px){.layout{grid-template-columns:1fr;}.sidebar{display:none;}nav{display:none;}}
+</style>
+</head>
+<body>
+
+<header><div class="header-inner">
+<a href="/" class="logo"><div class="live-dot"></div>[CyberWatch Daily]</a>
+<nav>
+  <a href="/">News</a>
+  <a href="/blog/">Blog</a>
+  <a href="/tools.html">Tools</a>
+  <a href="/best-vpn-2026.html">VPN Guide</a>
+  <a href="/#newsletter">Newsletter</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</nav>
+</div></header>
+
+<div class="layout">
+<article>
+<a href="/blog/" class="back">← Back to Blog</a>
+<div class="article-header">
+<div class="meta"><span class="cat">Threat Analysis</span><span class="date">December 10, 2026</span><span class="rt">10 min read</span></div>
+<h1>GreedyRat Botnet: Hijacked Android TV Boxes Sell Your Bandwidth</h1>
+<div class="excerpt">QiAnXin's XLab has documented GreedyRat, a Go-based Android botnet that runs six to eight bandwidth-sharing apps on cheap TV boxes and rents the same hardware out as cloud phones. XLab estimates more than 100,000 daily active nodes, and the boxes often arrive pre-infected. Defenders should care because a box like this puts a proxy exit node, with remote command capability, inside a home or small-office network.</div>
+<div class="author-byline">
+  <div class="author-avatar-sm">EC</div>
+  <div class="author-byline-info">
+    <div class="author-byline-name"><a href="/about.html">E. Cab</a></div>
+    <div class="author-byline-title">Cybersecurity Analyst · CyberWatch Daily</div>
+  </div>
+</div>
+<div class="tags"><span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">GreedyRat</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">Android TV box botnet</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">residential proxy</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">QiAnXin XLab</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">supply chain compromise</span></div>
+</div>
+<div class="content">
+<h2>What happened</h2>
+<p>On November 30, 2026, XLab, the threat research team of Chinese security vendor QiAnXin, published a report on a botnet it calls <strong>GreedyRat</strong>. The botnet has spent years infecting cheap Android TV boxes. It then monetizes them by quietly running commercial bandwidth-sharing software, so the victim's home connection is resold as residential proxy capacity. The Hacker News, CyberInsider, eSecurityPlanet and others covered the report.</p>
+<p>Key points from the public timeline:</p>
+<ul>
+<li><strong>Discovery:</strong> XLab's monitoring flagged a file named <code>daemon12138</code> on July 14, 2026. The file pointed to a domain drawing tens of millions of DNS queries.</li>
+<li><strong>Age:</strong> The oldest samples XLab found date to August 2023. Passive DNS puts the C2 domain <code>iot.pansy[.]pw</code> as early as November 2022, so the operation has likely run for at least four years.</li>
+<li><strong>Scale snapshot:</strong> On September 28, XLab counted more than 450,000 active nodes in a single bandwidth-sharing account, 97.9% on residential IPs. It also collected more than 660,000 MAC addresses. Because that figure comes from one account, XLab conservatively calls the botnet more than 100,000 daily active nodes and says the total infection count is unknown.</li>
+<li><strong>Disruption:</strong> XLab and partner organizations took over a core GreedyRat domain on November 9. XLab warns that the operators could regain access by pushing new malware through the same firmware update channel.</li>
+<li><strong>Command activity:</strong> Commands reached XLab's monitoring between August 21 and October 20, then stopped. The researchers do not say why, and they cannot rule out a move to a new channel.</li>
+<li><strong>Money:</strong> Monitored accounts earned more than 2 million RMB cumulatively. XLab estimates roughly 500,000 RMB a month across bandwidth sales, ad clicks, proxy resale and cloud-phone rentals.</li>
+</ul>
+<p><strong>Not publicly confirmed:</strong> attribution to a named actor or country (reporting describes a profit-driven, unattributed group); a CVE or specific exploited vulnerability; an exact victim count; and how the malicious firmware got into the vendor's update channel. XLab says it has not reproduced that process. It cannot tell whether the vendor's update server was compromised or the vendor itself operates GreedyRat.</p>
+
+<h2>Who is affected</h2>
+<p>The affected population is owners of low-cost, unbranded Android TV boxes and projectors, not any enterprise software product. XLab and secondary reporting name these models as confirmed cases:</p>
+<ul>
+<li>T95MAX, T95N, MXQ PRO, A95X F3 (including an A95X F3 Air firmware package) and HK1 RBOX TV boxes</li>
+<li>HY320 projectors running TXCZ firmware</li>
+</ul>
+<p>No specific firmware version numbers are given in the public coverage reviewed. Because many of these devices are white-label hardware sold under varying names, matching on the model name alone is unreliable. Treat any generic Android box from the same marketplaces as suspect.</p>
+<p><strong>Geography:</strong> Brazil accounts for 19.4% of DNS requests to the botnet, followed by South Africa and Colombia. The United States ranks seventh by infections but first by bandwidth contributed, because US residential IPs command higher prices.</p>
+<p><strong>Sectors:</strong> No sector targeting has been reported. The exposure is consumer and small-business networks, plus any corporate environment where staff connect personal streaming devices, or where a BYOD or guest segment is not isolated. For SOC teams, the practical risk is a remote-controllable, proxy-capable device on a network they are responsible for. It can also be a source of unattributable traffic that exits through a victim's IP address.</p>
+<p>The operators also appear to sell hardware directly. XLab found a storefront at <code>nas-lh[.]com</code> selling Android boxes with GreedyRat preinstalled. The same team has documented other TV-box botnets, including Kimwolf, which grew past 2 million devices.</p>
+
+<h2>How the attack works</h2>
+<h3>Delivery: pre-infected hardware and firmware updates</h3>
+<p>Reporting describes two routes. The first is boxes shipped with the malware already installed, including those sold through the operators' own storefront. The second is a firmware update pushed to the device after purchase. XLab tied GreedyRat to an A95X F3 Air firmware package that an XDA Forums user reported their box had downloaded automatically in 2025. No exploit of a public-facing service has been reported. This is supply-chain compromise, not a remote vulnerability.</p>
+<h3>Persistence and C2</h3>
+<ul>
+<li>GreedyRat is a Golang Android botnet. After installation it connects to C2 over <strong>MQTT</strong>, using hard-coded credentials, and waits for commands.</li>
+<li>It supports <strong>24 commands</strong>, including installing and removing apps, executing shell commands, opening Android Debug Bridge (ADB) access, launching DDoS attacks and creating virtual Android environments.</li>
+<li>The bandwidth-sharing components run under system-sounding process names such as <code>systemServer7</code> and restart automatically if killed.</li>
+<li>XLab says detection rates for GreedyRat's own samples remain very low.</li>
+</ul>
+<h3>Monetization</h3>
+<ul>
+<li><strong>Proxyjacking:</strong> XLab captured software from 15 commercial bandwidth-sharing platforms, with six to eight deployed per device. Named platforms include Pawns.app, Repocket, Honeygain and EarnFM. The apps and SDKs are legitimate; what is illegitimate is that the owner never agreed to run them. Customer traffic exits through the victim's IP, and the operators collect the payouts.</li>
+<li><strong>Cloud phones:</strong> GreedyRat builds virtual Android devices on the box using QEMU or a Docker-based Redroid environment. Each has spoofed identifiers (forged IMEI, Android ID, GPS), and apps are driven through accessibility-service JavaScript injection. Customers rent these remote phones for mass account creation, click fraud and similar abuse. XLab describes this as the first cloud-phone farm it has seen built from masses of real compromised devices.</li>
+</ul>
+<h3>ATT&amp;CK mapping (approximate)</h3>
+<p>MITRE's Enterprise matrix does not model consumer Android firmware well, so these mappings are approximate. They are drawn from behavior described in the reporting, not from a published XLab mapping.</p>
+<ul>
+<li><strong>T1195 – Supply Chain Compromise:</strong> pre-infected boxes and malicious firmware updates. Which sub-technique applies is not confirmed.</li>
+<li><strong>T1496 – Resource Hijacking:</strong> bandwidth and compute used for proxying and cloud phones.</li>
+<li><strong>T1090 – Proxy:</strong> victim connections relay customer traffic.</li>
+<li><strong>T1071 – Application Layer Protocol:</strong> MQTT-based C2.</li>
+<li><strong>T1059 – Command and Scripting Interpreter:</strong> remote shell command execution.</li>
+<li><strong>T1036 – Masquerading:</strong> system-style process names such as <code>systemServer7</code>.</li>
+<li><strong>T1498 – Network Denial of Service:</strong> the DDoS command.</li>
+</ul>
+<h3>Publicly released indicators</h3>
+<p>No CVE has been assigned or reported. Indicators from public reporting:</p>
+<ul>
+<li>C2 domain: <code>iot.pansy[.]pw</code> (reported as partly taken over on November 9)</li>
+<li>Storefront: <code>nas-lh[.]com</code></li>
+<li>File name: <code>daemon12138</code></li>
+<li>Process name: <code>systemServer7</code></li>
+<li>Payload SHA-256, from a downloader manifest as relayed by secondary coverage: <code>9a33dac2952da554cbc5231152fe2408aff3b9176bfd1fad92414764602cc4db</code></li>
+</ul>
+<p>XLab's own report is the authoritative source for the full hash and domain list, including the obfuscated sample hashes and eight operator email addresses. Verify against it before blocking. Secondary write-ups reproduce the hash lists inconsistently.</p>
+
+<h2>Detection guidance for defenders</h2>
+<p>Most of these devices will never run EDR, so detection is network-first. The most useful telemetry is DNS logs, firewall or NetFlow data, DHCP leases, and any Wi-Fi controller inventory that identifies Android-based media devices.</p>
+<h3>What to look for</h3>
+<ul>
+<li>DNS lookups for the published C2 and storefront domains. This is the cleanest signal, but domain takeover and operator infrastructure changes limit its lifespan.</li>
+<li>Long-lived outbound MQTT sessions (TCP 1883 or 8883) from streaming boxes, projectors or other media-class devices. MQTT is rare on a typical user VLAN, so it stands out.</li>
+<li>Media devices that talk to several different bandwidth-sharing or proxy-network domains. A legitimate user might run one such app; GreedyRat runs six to eight at once.</li>
+<li>Sustained high upstream traffic from an entertainment device while idle, particularly many short connections to diverse external IPs.</li>
+<li>Inbound or internal connections to TCP 5555 (ADB's default port) on TV boxes. This suggests the ADB-enable command was used. The port is a common default, but the reporting does not confirm GreedyRat uses it.</li>
+</ul>
+<h3>Example hunting queries</h3>
+<p>KQL against DNS data (for example Microsoft Sentinel's <code>DnsEvents</code>). It finds clients resolving the published GreedyRat domains:</p>
+<pre><code>DnsEvents
+| where TimeGenerated &gt; ago(90d)
+| where Name has_any ("pansy.pw", "nas-lh.com")
+| summarize Queries=count(), FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated) by ClientIP, Name
+| order by Queries desc</code></pre>
+<p>Generic pseudo-query for firewall or flow logs. It finds IoT or media-VLAN hosts holding MQTT connections to the internet, to be triaged against device inventory:</p>
+<pre><code>FROM firewall_logs
+WHERE src_zone IN ("IoT","Media","Guest")
+  AND dst_port IN (1883, 8883)
+  AND dst_ip NOT IN (approved_broker_list)
+GROUP BY src_ip, dst_ip, dst_port
+HAVING total_duration &gt; 1h OR connection_count &gt; 50</code></pre>
+<p>Keyword hunt for bandwidth-sharing traffic. This is not an IOC list. It surfaces candidates for manual review, and the keywords may match legitimate user-installed apps:</p>
+<pre><code>DnsEvents
+| where TimeGenerated &gt; ago(30d)
+| where Name has_any ("honeygain", "pawns", "repocket", "earn.fm")
+| summarize Domains=dcount(Name), Clients=make_set(ClientIP, 20) by bin(TimeGenerated, 1d)</code></pre>
+<p>For a device in hand, ADB can check for the masquerading process. A match is strong evidence; an empty result is not proof of a clean box, since the malware may rename or hide components:</p>
+<pre><code>adb shell ps -A | grep -i -E "systemServer[0-9]|daemon12138"</code></pre>
+
+<h2>Mitigation and response</h2>
+<ol>
+<li><strong>Isolate first.</strong> Move all Android TV boxes, projectors and similar media devices onto a segmented IoT or guest VLAN with no access to internal resources. Default-deny outbound except what the device needs for streaming, and block inbound ADB.</li>
+<li><strong>Block known indicators.</strong> Sinkhole or block the published domains at DNS and the egress firewall. Treat this as a stopgap: XLab warns operators can return through the firmware update channel.</li>
+<li><strong>Restrict MQTT egress.</strong> Deny outbound 1883 and 8883 from user and media segments unless a specific broker is approved.</li>
+<li><strong>Inventory.</strong> Match DHCP and MAC data against the affected model list (T95MAX, T95N, MXQ PRO, A95X F3, HK1 RBOX, HY320). Identify who owns each device and where it was purchased.</li>
+<li><strong>Remediate by replacing, not cleaning.</strong> If the firmware is the infection route, a factory reset may not remove it, and the update channel can reinstall it. No vendor fix or advisory has been publicly reported. The safe response for a confirmed or suspected box is to retire it and replace it with a device from a vendor with a certified, updatable Android TV build (for example, Google-certified). Do not reflash it from the same vendor source.</li>
+<li><strong>Escalate where relevant.</strong> If an infected device sat on a corporate or small-business network, review traffic from that segment for the infection period, since its IP may have been used to relay third-party traffic. Check whether any of that traffic could have been attributed to your organization (abuse complaints, blocklisting of your egress IP).</li>
+<li><strong>Procurement control.</strong> Prohibit unbranded Android boxes from business networks and issue guidance for BYOD and guest Wi-Fi.</li>
+</ol>
+<p>XLab's own recommendations are broader: criminal investigation of the infrastructure, accounts and wallets; blocking disclosed domains and IPs; and device-side abuse detection by the bandwidth-sharing platforms.</p>
+
+<h2>What individuals should do</h2>
+<ul>
+<li><strong>Check the model.</strong> If you own one of the listed boxes or a similar no-name box, assume it may be affected, especially if you bought it from a marketplace seller.</li>
+<li><strong>Watch for symptoms.</strong> Unexplained slowdowns, constant network activity while the box is idle, and apps you did not install are possible signs. XLab notes the infected devices give owners little sign that anything is wrong, so a clean-looking box proves nothing.</li>
+<li><strong>Disconnect or replace.</strong> Unplug the device from your network, and consider replacing it with a certified Android TV or streaming device from an established brand.</li>
+<li><strong>Isolate the next device.</strong> Put streaming boxes on your router's guest network where possible, away from laptops, phones and file shares.</li>
+<li><strong>Review accounts.</strong> The reporting describes bandwidth and compute theft, not credential theft. Changing passwords is a reasonable precaution if the box was signed into accounts, but it is not a confirmed requirement.</li>
+</ul>
+
+<h2>FAQ</h2>
+<h3>Does GreedyRat exploit a vulnerability I can patch?</h3>
+<p>No CVE or vulnerability has been reported. Infection comes through pre-installed malware and firmware updates, so there is no patch to apply. The remedy is isolation or replacement of the hardware.</p>
+<h3>Are Honeygain, Pawns.app and Repocket themselves compromised?</h3>
+<p>Public reporting does not say they are. The botnet abuses their official software and SDKs, installing them without the owner's consent so that payouts go to the operators. XLab recommends that these platforms add device-side abuse detection.</p>
+<h3>Is the botnet shut down?</h3>
+<p>Not confirmed. XLab and partners took over a core domain on November 9, and commands seen in monitoring stopped on October 20. However, XLab says the operators can push new malware through the firmware update channel, and it cannot rule out a move to a new C2 channel.</p>
+
+<h2>Bottom line</h2>
+<p>GreedyRat is not a headline-grabbing intrusion: it steals bandwidth and compute, not data. But a botnet of this size with remote shell, ADB and DDoS capability, delivered via firmware that persists on hardware the owner cannot easily clean, is a real network-hygiene problem. The main impact for most SOCs is on segmentation, guest and BYOD policy, and egress controls. Prioritize isolating media devices and hunting for the published indicators. Do not expect the domain takeover to have ended the threat.</p>
+<p style="font-family:var(--mono);font-size:12px;color:var(--text3);margin-top:2rem;padding-top:1rem;border-top:1px solid var(--border);">Original reporting: <a href="https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html" target="_blank" rel="nofollow noopener">The Hacker News</a></p>
+</div>
+
+<div class="author-bio-box">
+  <div class="avatar">EC</div>
+  <div>
+    <h4><a href="/about.html" style="color:var(--text);text-decoration:none;">E. Cab</a></h4>
+    <div class="role">Cybersecurity Analyst, CyberWatch Daily</div>
+    <p>Cybersecurity professional with hands-on experience in defensive operations, threat intelligence, and incident response. Covers ransomware, phishing, nation-state threats, and practical security guidance for individuals and organizations.</p>
+  </div>
+</div>
+
+<div class="cta">
+<p><strong>Protect yourself with tools recommended by cybersecurity professionals:</strong><br>
+The tools below are independently selected based on security audits, transparency, and real-world effectiveness.</p>
+<a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" rel="noopener" class="cta-btn">Get NordVPN — 70% Off</a>
+<a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" rel="noopener" class="cta-btn">Try NordPass Free</a>
+<a href="https://bitwarden.com" target="_blank" rel="noopener" class="cta-btn">Try Bitwarden Free</a>
+</div>
+</article>
+
+<aside class="sidebar">
+<div class="sc"><div class="st">Daily Newsletter</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:1rem;line-height:1.6;">Get daily threat intelligence delivered to your inbox every morning. Free, no spam.</p>
+<button class="nb" onclick="window.open('https://cyberwatchdaily.beehiiv.com/subscribe','_blank')">Subscribe Free →</button>
+</div>
+<div class="sc"><div class="st">About the Author</div>
+<p style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:0.75rem;"><strong style="color:var(--text);">E. Cab</strong> is a cybersecurity analyst covering threat intelligence, ransomware, and defensive operations.</p>
+<a href="/about.html" style="font-family:var(--mono);font-size:12px;color:var(--green);">Read full bio →</a>
+</div>
+<div class="sc"><div class="st">Recommended Tools</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordVPN</div><div style="font-size:11px;color:var(--text3);">Best-in-class VPN protection</div></div><a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" class="tb">70% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordPass</div><div style="font-size:11px;color:var(--text3);">Secure password manager</div></div><a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Bitwarden</div><div style="font-size:11px;color:var(--text3);">Open-source vault</div></div><a href="https://bitwarden.com" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">DeleteMe</div><div style="font-size:11px;color:var(--text3);">Remove your data</div></div><a href="https://joindeleteme.com/refer?coupon=DELETEME10" target="_blank" class="tb">10% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Aura</div><div style="font-size:11px;color:var(--text3);">Identity protection</div></div><a href="https://www.aura.com/" target="_blank" class="tb">Try Free</a></div>
+</div>
+<div class="sc"><div class="st">Security Hardware</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5 NFC</div><div style="font-size:11px;color:var(--text3);">Best hardware security key</div></div><a href="https://www.amazon.com/dp/B08DHL1YDL?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5C NFC</div><div style="font-size:11px;color:var(--text3);">USB-C + NFC version</div></div><a href="https://www.amazon.com/dp/B08F5D5X7T?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Privacy Screen</div><div style="font-size:11px;color:var(--text3);">Anti-spy laptop filter</div></div><a href="https://www.amazon.com/s?k=privacy+screen+filter+laptop&tag=cyberwatchdai-20" target="_blank" class="tb">Shop →</a></div>
+</div>
+</aside>
+</div>
+
+<footer><div class="fi">
+<div class="fl">[CyberWatch Daily]</div>
+<div class="fli">
+  <a href="/">Home</a>
+  <a href="/blog/">Blog</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+  <a href="/privacy-policy.html">Privacy</a>
+</div>
+<div class="fc">© 2026 CyberWatch Daily · cyberwatchdaily.net</div>
+</div></footer>
+
+</body>
+</html>
