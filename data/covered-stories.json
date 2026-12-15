@@ -138,5 +138,12 @@
     "title": "PLUME CASTLE: FLASHHILL NetScaler Bootkit Survives Upgrades",
     "storyTitle": "Google: China-Linked PLUME CASTLE Hackers Deploy Update-Resistant Malware",
     "storyUrl": "https://hackread.com/google-china-plume-castle-hackers-update-malware/"
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "shadowwraith-turla-linked-backdoor-compiles-c-in-memory-2026-12-15",
+    "title": "ShadowWraith: Turla-Linked Backdoor Compiles C# in Memory",
+    "storyTitle": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "storyUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
   }
 ]
