@@ -264,4 +264,10 @@
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://cyberwatchdaily.net/blog/exchange-owa-zero-day-cve-2026-145693-what-defenders-must-do-2026-12-16.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

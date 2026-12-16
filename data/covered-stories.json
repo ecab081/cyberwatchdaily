@@ -145,5 +145,12 @@
     "title": "ShadowWraith: Turla-Linked Backdoor Compiles C# in Memory",
     "storyTitle": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
     "storyUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "exchange-owa-zero-day-cve-2026-145693-what-defenders-must-do-2026-12-16",
+    "title": "Exchange OWA Zero-Day CVE-2026-145693: What Defenders Must Do",
+    "storyTitle": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "storyUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
   }
 ]
