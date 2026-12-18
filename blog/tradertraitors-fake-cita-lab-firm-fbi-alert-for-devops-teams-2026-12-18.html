@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TraderTraitor's Fake 'CITA Lab' Firm: FBI Alert for DevOps Teams - CyberWatch Daily</title>
+<meta name="description" content="FBI alert I-121726-PSA: North Korea's TraderTraitor ran fake firm CITA Lab to infect crypto DevOps staff via code tests. IOCs, hunting queries, mitigations.">
+<link rel="canonical" href="https://cyberwatchdaily.net/blog/tradertraitors-fake-cita-lab-firm-fbi-alert-for-devops-teams-2026-12-18.html">
+<meta property="og:title" content="TraderTraitor's Fake 'CITA Lab' Firm: FBI Alert for DevOps Teams">
+<meta property="og:description" content="On December 17, the FBI said North Korea's TraderTraitor ran a fake blockchain company, CITA Lab, to hand DevOps staff booby-trapped &quot;code review tests&quot;. The alert gives four domains to check and one blunt rule: no hiring-test code on company machines. Any crypto or blockchain firm whose engineers take outside interviews should search its logs now.">
+<meta property="og:url" content="https://cyberwatchdaily.net/blog/tradertraitors-fake-cita-lab-firm-fbi-alert-for-devops-teams-2026-12-18.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CyberWatch Daily">
+<meta property="og:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TraderTraitor's Fake 'CITA Lab' Firm: FBI Alert for DevOps Teams">
+<meta name="twitter:description" content="On December 17, the FBI said North Korea's TraderTraitor ran a fake blockchain company, CITA Lab, to hand DevOps staff booby-trapped &quot;code review tests&quot;. The alert gives four domains to check and one blunt rule: no hiring-test code on company machines. Any crypto or blockchain firm whose engineers take outside interviews should search its logs now.">
+<meta name="twitter:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"TraderTraitor's Fake 'CITA Lab' Firm: FBI Alert for DevOps Teams","description":"On December 17, the FBI said North Korea's TraderTraitor ran a fake blockchain company, CITA Lab, to hand DevOps staff booby-trapped \"code review tests\". The alert gives four domains to check and one blunt rule: no hiring-test code on company machines. Any crypto or blockchain firm whose engineers take outside interviews should search its logs now.","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Person","name":"E. Cab","jobTitle":"Cybersecurity Analyst","url":"https://cyberwatchdaily.net/about.html"},"publisher":{"@type":"Organization","name":"CyberWatch Daily","url":"https://cyberwatchdaily.net"},"mainEntityOfPage":"https://cyberwatchdaily.net/blog/tradertraitors-fake-cita-lab-firm-fbi-alert-for-devops-teams-2026-12-18.html"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6298202092368819" crossorigin="anonymous"></script>
+<style>
+:root{--bg:#080c0f;--bg2:#0d1317;--bg3:#121920;--surface:#161e26;--surface2:#1c2730;--border:rgba(0,255,136,0.12);--border2:rgba(0,255,136,0.25);--green:#00ff88;--green-dark:#003d1f;--text:#e0edd6;--text2:#7a9e8a;--text3:#3d5a47;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Sans",sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--green);text-decoration:none;}a:hover{text-decoration:underline;}
+header{border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;background:rgba(8,12,15,0.97);backdrop-filter:blur(12px);z-index:100;}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;}
+.logo{font-family:var(--mono);font-size:17px;font-weight:600;color:var(--green);display:flex;align-items:center;gap:8px;}
+.live-dot{width:7px;height:7px;background:var(--green);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+nav{display:flex;gap:1.5rem;font-family:var(--mono);font-size:12px;}nav a{color:var(--text2);}nav a:hover{color:var(--green);text-decoration:none;}
+.layout{max-width:1100px;margin:0 auto;padding:2rem;display:grid;grid-template-columns:1fr 280px;gap:2.5rem;}
+.back{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;color:var(--text3);margin-bottom:1.5rem;}
+.back:hover{color:var(--green);text-decoration:none;}
+.article-header{margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid var(--border);}
+.meta{display:flex;gap:10px;align-items:center;margin-bottom:1rem;flex-wrap:wrap;}
+.cat{font-family:var(--mono);font-size:10px;padding:3px 10px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);text-transform:uppercase;}
+.date{font-family:var(--mono);font-size:11px;color:var(--text3);}
+.rt{font-family:var(--mono);font-size:11px;color:var(--text3);}
+h1{font-family:var(--mono);font-size:clamp(20px,3vw,30px);font-weight:600;line-height:1.3;margin-bottom:1rem;}
+.excerpt{font-size:16px;color:var(--text2);line-height:1.8;padding:1.25rem 1.5rem;background:var(--bg2);border-left:3px solid var(--green);margin-bottom:1.5rem;}
+.author-byline{display:flex;align-items:center;gap:12px;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);margin-bottom:1.5rem;}
+.author-avatar-sm{width:40px;height:40px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-byline-info{font-size:13px;}
+.author-byline-name{color:var(--text);font-weight:500;}
+.author-byline-name a{color:var(--text);}.author-byline-name a:hover{color:var(--green);text-decoration:none;}
+.author-byline-title{color:var(--text3);font-family:var(--mono);font-size:11px;margin-top:2px;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem;}
+.content h2{font-family:var(--mono);font-size:19px;font-weight:500;margin:2.5rem 0 1rem;padding-bottom:0.5rem;border-bottom:1px solid var(--border);color:var(--text);}
+.content h3{font-family:var(--mono);font-size:15px;font-weight:500;margin:1.75rem 0 0.75rem;color:var(--green);}
+.content p{color:var(--text2);margin-bottom:1.4rem;line-height:1.85;font-size:15px;}
+.content ul,.content ol{color:var(--text2);padding-left:1.5rem;margin-bottom:1.4rem;font-size:15px;}
+.content li{margin-bottom:0.6rem;line-height:1.75;}
+.content strong{color:var(--text);font-weight:500;}
+.content em{color:var(--text2);font-style:italic;}
+.content a{color:var(--green);}
+.content pre{background:var(--bg2);border:1px solid var(--border);padding:1rem;overflow-x:auto;margin:0 0 1.4rem;}
+.content code{font-family:var(--mono);font-size:13px;color:var(--text);}
+.content blockquote{border-left:3px solid var(--green);padding:1rem 1.25rem;background:var(--bg2);margin:1.5rem 0;color:var(--text2);font-style:italic;}
+.author-bio-box{background:var(--bg2);border:1px solid var(--border);padding:1.5rem;margin:2.5rem 0;display:flex;gap:1.25rem;align-items:flex-start;}
+.author-bio-box .avatar{width:56px;height:56px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:18px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-bio-box h4{font-family:var(--mono);font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px;}
+.author-bio-box .role{font-family:var(--mono);font-size:11px;color:var(--green);margin-bottom:8px;}
+.author-bio-box p{color:var(--text2);font-size:13px;line-height:1.7;margin:0;}
+.cta{background:var(--bg2);border:1px solid var(--border2);padding:1.5rem;margin:2.5rem 0;}
+.cta p{color:var(--text2);font-size:14px;margin-bottom:1rem;line-height:1.7;}
+.cta-btn{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:600;padding:9px 20px;background:var(--green);color:#000;margin-right:8px;margin-bottom:6px;}
+.cta-btn:hover{background:#fff;text-decoration:none;}
+.sidebar{display:flex;flex-direction:column;gap:1.5rem;}
+.sc{background:var(--surface);border:1px solid var(--border);padding:1.25rem;}
+.st{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--text3);margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);}
+.tl{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:13px;}
+.tl:last-child{border-bottom:none;padding-bottom:0;}
+.tb{font-family:var(--mono);font-size:10px;padding:2px 6px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);}
+.nb{width:100%;background:var(--green);color:#000;font-family:var(--mono);font-size:12px;font-weight:600;padding:10px;border:none;cursor:pointer;}
+.nb:hover{background:#fff;}
+footer{border-top:1px solid var(--border);padding:1.5rem 2rem;margin-top:2rem;}
+.fi{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.fl{font-family:var(--mono);font-size:14px;color:var(--green);}
+.fli{display:flex;gap:1rem;font-family:var(--mono);font-size:11px;}
+.fli a{color:var(--text3);}.fli a:hover{color:var(--green);text-decoration:none;}
+.fc{font-family:var(--mono);font-size:11px;color:var(--text3);}
+@media(max-width:768px){.layout{grid-template-columns:1fr;}.sidebar{display:none;}nav{display:none;}}
+</style>
+</head>
+<body>
+
+<header><div class="header-inner">
+<a href="/" class="logo"><div class="live-dot"></div>[CyberWatch Daily]</a>
+<nav>
+  <a href="/">News</a>
+  <a href="/blog/">Blog</a>
+  <a href="/tools.html">Tools</a>
+  <a href="/best-vpn-2026.html">VPN Guide</a>
+  <a href="/#newsletter">Newsletter</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</nav>
+</div></header>
+
+<div class="layout">
+<article>
+<a href="/blog/" class="back">← Back to Blog</a>
+<div class="article-header">
+<div class="meta"><span class="cat">Threat Analysis</span><span class="date">December 18, 2026</span><span class="rt">9 min read</span></div>
+<h1>TraderTraitor's Fake 'CITA Lab' Firm: FBI Alert for DevOps Teams</h1>
+<div class="excerpt">On December 17, the FBI said North Korea's TraderTraitor ran a fake blockchain company, CITA Lab, to hand DevOps staff booby-trapped "code review tests". The alert gives four domains to check and one blunt rule: no hiring-test code on company machines. Any crypto or blockchain firm whose engineers take outside interviews should search its logs now.</div>
+<div class="author-byline">
+  <div class="author-avatar-sm">EC</div>
+  <div class="author-byline-info">
+    <div class="author-byline-name"><a href="/about.html">E. Cab</a></div>
+    <div class="author-byline-title">Cybersecurity Analyst · CyberWatch Daily</div>
+  </div>
+</div>
+<div class="tags"><span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">TraderTraitor</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">CITA Lab</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">North Korea</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">FBI IC3 alert</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">DevOps security</span></div>
+</div>
+<div class="content">
+<p>The FBI has published an alert on a North Korean social-engineering operation. TraderTraitor actors built a fake blockchain company called CITA Lab and used it to get malware onto the machines of DevOps staff at crypto firms. The lure was a hiring process, and the exploit was a request to run code. No software vulnerability is involved, and the FBI has not published a CVE, a malware family name or file hashes. The public indicators are four domains and the behavioural pattern.</p>
+
+<h2>What happened</h2>
+<p>On <strong>December 17, 2026</strong>, the FBI's Internet Crime Complaint Center released public service announcement <strong>I-121726-PSA</strong>. It says North Korean TraderTraitor actors <em>operated a fictitious company, "CITA Lab,"</em> to lure targets into fraudulent interviews and "code review tests" that quietly installed malware on victims' computers.</p>
+<p>Reported timeline and facts:</p>
+<ul>
+<li><strong>Since at least late July 2026:</strong> TraderTraitor operated CITA Lab as a front. It presented itself as a blockchain infrastructure provider with a website and open positions.</li>
+<li><strong>Recruitment channels:</strong> Public reporting says jobs were advertised on its own site and on LinkedIn, Job3.co, Medium, X and Facebook. People posing as recruiters also messaged DevOps workers directly on LinkedIn and China's Maimai platform.</li>
+<li><strong>October 2026:</strong> Infrastructure tied to the campaign was taken offline. The FBI then notified blockchain and cryptocurrency companies whose DevOps employees had been compromised. The Record notes that several CITA Lab accounts no longer appear on LinkedIn.</li>
+<li><strong>December 17, 2026:</strong> The FBI went public so other companies could warn staff and "identify any unreported compromises". That wording suggests the full victim set may not be known.</li>
+</ul>
+<p>Several outlets (The Record, Decrypt, The Block and others) covered the alert. The original source is the IC3 PSA.</p>
+
+<h3>What is not confirmed</h3>
+<ul>
+<li><strong>Victim count and losses:</strong> The alert does not name victims or say how much was stolen.</li>
+<li><strong>Link to the Binance theft:</strong> The FBI attributed the October theft of more than $6 billion from Binance to TraderTraitor, and Binance later said its breach began with a fake recruiter approaching an engineer. Outlets covering the CITA Lab alert consistently note that the FBI did not connect CITA Lab to that incident. Treat the two as the same playbook, not the same campaign.</li>
+<li><strong>Malware family, CVEs, hashes:</strong> Public reporting does not identify any of these.</li>
+</ul>
+
+<h2>Who is affected</h2>
+<p>The stated target is <strong>DevOps employees of blockchain and cryptocurrency companies</strong>. That focus makes sense. DevOps and infrastructure engineers typically hold cloud credentials, CI/CD access, deployment tooling and, at crypto firms, a path toward signing infrastructure and wallet systems. One compromised workstation can reach production.</p>
+<ul>
+<li><strong>Sectors:</strong> Exchanges, custodians, blockchain infrastructure providers and similar crypto-native firms. Any company with engineers who attract recruiter attention on LinkedIn is plausibly exposed.</li>
+<li><strong>Regions:</strong> Not specified. The use of Maimai shows recruiters also approached targets in Chinese-language professional networks, so this is not limited to US or English-speaking staff.</li>
+<li><strong>Products and versions:</strong> None. The attack relies on user-run code, not a product flaw, so there is nothing to patch.</li>
+<li><strong>Scale:</strong> The FBI says it notified "several" crypto companies, according to The Record. No total has been published.</li>
+</ul>
+<p>One detail matters for defenders. Reporting indicates the malicious repositories were hosted on the actor's own domains instead of a public code-hosting site. Blocking or alerting on those domains is therefore a high-fidelity control. It also means the next campaign will probably use different domains.</p>
+
+<h2>How the attack works</h2>
+<ol>
+<li><strong>Build a believable company.</strong> The actors set up a branded firm with a website, service pages and job listings, and created recruiter profiles on professional platforms.</li>
+<li><strong>Approach the target.</strong> Fake recruiters contacted DevOps staff directly, or candidates applied to the posted roles.</li>
+<li><strong>Interview, then the "test".</strong> Candidates were given a coding assignment or "code review". They were asked to <strong>clone a repository from CITA Lab's own Git servers</strong> and run it locally.</li>
+<li><strong>Execution.</strong> The repository contained malicious code that infected the device when it was run. The FBI says this enabled credential theft, privilege escalation and theft of virtual assets from the victim's employer.</li>
+</ol>
+<p>The FBI summary does not say which language, build tool or hook triggered execution. It does not describe how privileges were escalated or how funds were moved. Those parts of the chain are unconfirmed publicly. Defenders should assume any normal developer execution path could be abused. That includes package install scripts, build scripts, IDE tasks and test runners.</p>
+
+<h3>ATT&amp;CK mapping (only where the public facts support it)</h3>
+<ul>
+<li><strong>T1585.001 – Establish Accounts: Social Media Accounts:</strong> fake recruiter and company profiles.</li>
+<li><strong>T1583.001 – Acquire Infrastructure: Domains:</strong> the citalab domains and their Git servers.</li>
+<li><strong>T1566.003 – Phishing: Spearphishing via Service:</strong> direct contact through LinkedIn and Maimai.</li>
+<li><strong>T1204.002 – User Execution: Malicious File:</strong> the target runs the supplied code. This is the closest fit, since the exact execution mechanism is not published.</li>
+<li><strong>T1657 – Financial Theft:</strong> the stated end goal of stealing crypto assets.</li>
+</ul>
+<p>The FBI also cites credential theft and privilege escalation. The public summary gives no technique-level detail, so this article does not assign sub-technique IDs to them.</p>
+
+<h3>Published indicators</h3>
+<p>Domains named by the FBI (defanged here):</p>
+<ul>
+<li><code>citalab[.]com</code></li>
+<li><code>git.citalab[.]com</code></li>
+<li><code>citalab[.]net</code></li>
+<li><code>git.citalab[.]net</code></li>
+</ul>
+<p>The two <code>git.</code> hosts are the ones reported to have served the repositories. No IP addresses, file hashes, CVEs or malware signatures have been confirmed in public reporting. Check the original PSA for any further detail before relying on this list.</p>
+
+<h2>Detection guidance for defenders</h2>
+<p>The domains are down, so a hit most likely means <em>historical</em> exposure since late July. Run these as retrospective hunts over at least 5 months of data, and prioritise DevOps, SRE and platform engineers. The FBI's wording suggests some compromises were never reported.</p>
+
+<h3>1. Retro-hunt for the indicators</h3>
+<ul>
+<li>DNS, proxy, firewall and secure web gateway logs for any lookup or connection to the four domains.</li>
+<li>Email and chat gateways for messages or links containing "citalab".</li>
+<li>Endpoint command-line history and shell history for <code>git clone</code> against those hosts.</li>
+<li>Personal devices and home networks are often outside corporate telemetry. Ask engineers directly whether they interacted with CITA Lab.</li>
+</ul>
+
+<h3>2. Example KQL (Microsoft Defender)</h3>
+<pre><code>// Network connections or git commands touching CITA Lab infrastructure
+union
+( DeviceNetworkEvents
+  | where Timestamp &gt; ago(180d)
+  | where RemoteUrl has "citalab"
+  | project Timestamp, DeviceName, InitiatingProcessAccountName, InitiatingProcessFileName, InitiatingProcessCommandLine, RemoteUrl, RemoteIP ),
+( DeviceProcessEvents
+  | where Timestamp &gt; ago(180d)
+  | where ProcessCommandLine has "citalab"
+  | project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessFileName )
+| order by Timestamp asc</code></pre>
+<p><em>What it finds:</em> any endpoint that resolved, connected to or ran a command referencing the CITA Lab domains, including <code>git clone</code>.</p>
+
+<h3>3. Behavioural hunt: unfamiliar repos spawning risky children</h3>
+<pre><code>// Dev tooling launched from a freshly cloned repo that then spawns shells or downloaders
+DeviceProcessEvents
+| where Timestamp &gt; ago(180d)
+| where InitiatingProcessFileName in~ ("node.exe","npm.cmd","python.exe","pip.exe","go.exe","cargo.exe","code.exe","make.exe")
+| where FileName in~ ("powershell.exe","cmd.exe","curl.exe","wget.exe","bash.exe","certutil.exe")
+| where ProcessCommandLine has_any ("http","Invoke-WebRequest","-enc","base64")
+| summarize Count=count(), Cmds=make_set(ProcessCommandLine, 5) by DeviceName, AccountName, InitiatingProcessFileName
+| order by Count desc</code></pre>
+<p><em>What it finds:</em> developer tools that spawn shells or downloaders, a common sign of a trojanised project. It will be noisy on build servers, so scope it to engineer workstations and tune.</p>
+
+<h3>4. Post-compromise signals to review</h3>
+<ul>
+<li><strong>Cloud and CI/CD audit logs:</strong> new access keys, token creation, role changes or API use from unfamiliar IPs, tied to accounts of engineers who had recruiter contact.</li>
+<li><strong>Source control and secrets:</strong> unusual cloning of many repositories, or access to secrets stores, by those users.</li>
+<li><strong>Wallet and signing systems:</strong> any change in approval workflows, signer configuration or new devices registered for signing.</li>
+<li><strong>Browser and credential stores:</strong> unexpected access to saved credentials or session tokens on developer laptops.</li>
+</ul>
+
+<h2>Mitigation and response</h2>
+<p>There is no patch. Controls are procedural and architectural. Listed by priority:</p>
+<ol>
+<li><strong>Run the retro-hunt above and ask staff directly.</strong> Include anyone who recently interviewed elsewhere. If there is a hit, treat the endpoint as compromised.</li>
+<li><strong>If a hit is found, contain first.</strong> Isolate the device, then <em>rotate from a clean machine</em>: cloud keys, API tokens, SSH keys, CI/CD secrets, VPN and SSO sessions, and any signing-related credentials. Review what that user could reach and audit activity since the first contact date. Notify the FBI through your local field office or IC3, as the PSA requests.</li>
+<li><strong>Adopt the FBI's core rule:</strong> do not execute code or files on company devices as part of a purported "code review test" or "skill assessment". The FBI also advises against cloning, downloading or forking code from unverified sources on company or personal devices.</li>
+<li><strong>Remove the blast radius.</strong> Engineers who touch signing or treasury systems should not hold standing production access from a general-purpose laptop. Use short-lived credentials, hardware-backed keys, just-in-time access and separate admin workstations.</li>
+<li><strong>Add network controls.</strong> Block the four domains. Consider restricting Git egress from corporate devices to approved hosts, or at least alerting on first-seen Git remotes.</li>
+<li><strong>Harden developer endpoints.</strong> Open untrusted repos only in disposable VMs or containers with no credentials mounted. Disable automatic task execution in IDEs for untrusted workspaces. Keep EDR on developer machines, since many orgs exempt them.</li>
+<li><strong>Update security awareness for the right audience.</strong> Generic phishing training rarely covers a polished recruiter on LinkedIn. Brief engineers specifically, and give them a safe route to report suspicious approaches.</li>
+</ol>
+
+<h2>What individuals should do</h2>
+<p>This applies to anyone in crypto, blockchain or infrastructure engineering who is job hunting or gets recruiter messages.</p>
+<ul>
+<li>Never run a take-home test on a work laptop or any machine with work credentials, SSH keys or wallet access.</li>
+<li>If you have to review a repo, use a throwaway VM with no logged-in accounts, and read install and build scripts first.</li>
+<li>Check the company independently. A real firm has verifiable staff, history and references, and should not insist you run unfamiliar code locally.</li>
+<li>If you interacted with CITA Lab or cloned from its domains, tell your security team immediately, change credentials from a clean device, and report to the FBI or IC3.</li>
+</ul>
+
+<h2>FAQ</h2>
+<h3>Is there a CVE or patch for this?</h3>
+<p>No. Public reporting describes a social-engineering campaign in which the victim runs the malicious code. The FBI has not published a CVE, malware name or file hashes.</p>
+<h3>Was CITA Lab behind the Binance theft?</h3>
+<p>Not confirmed. The FBI attributed the Binance theft to TraderTraitor, and Binance said the breach began with a fake recruiter, but the CITA Lab alert does not connect the two. The tactic is similar, but the link between this front company and that incident is unproven.</p>
+<h3>If the domains are offline, is the threat over?</h3>
+<p>No. The takedown ended this infrastructure, not the technique. TraderTraitor has used fake job tests before. Expect new fronts and domains, and check historical logs for earlier exposure.</p>
+
+<h2>Bottom line</h2>
+<p>This advisory is thin on technical indicators but useful as a warning. A state-backed group with a record of billion-dollar crypto thefts is investing in fake companies and recruiter personas to get a privileged engineer to run its code. For crypto and blockchain firms, the hiring and interview channel should be treated as an attack path, and retro-hunting for the four domains is a cheap first step. The wider lesson is that unreviewed code on a machine with production access is the real risk, whoever sends it.</p>
+<p style="font-family:var(--mono);font-size:12px;color:var(--text3);margin-top:2rem;padding-top:1rem;border-top:1px solid var(--border);">Original reporting: <a href="https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi" target="_blank" rel="nofollow noopener">Decrypt</a></p>
+</div>
+
+<div class="author-bio-box">
+  <div class="avatar">EC</div>
+  <div>
+    <h4><a href="/about.html" style="color:var(--text);text-decoration:none;">E. Cab</a></h4>
+    <div class="role">Cybersecurity Analyst, CyberWatch Daily</div>
+    <p>Cybersecurity professional with hands-on experience in defensive operations, threat intelligence, and incident response. Covers ransomware, phishing, nation-state threats, and practical security guidance for individuals and organizations.</p>
+  </div>
+</div>
+
+<div class="cta">
+<p><strong>Protect yourself with tools recommended by cybersecurity professionals:</strong><br>
+The tools below are independently selected based on security audits, transparency, and real-world effectiveness.</p>
+<a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" rel="noopener" class="cta-btn">Get NordVPN — 70% Off</a>
+<a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" rel="noopener" class="cta-btn">Try NordPass Free</a>
+<a href="https://bitwarden.com" target="_blank" rel="noopener" class="cta-btn">Try Bitwarden Free</a>
+</div>
+</article>
+
+<aside class="sidebar">
+<div class="sc"><div class="st">Daily Newsletter</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:1rem;line-height:1.6;">Get daily threat intelligence delivered to your inbox every morning. Free, no spam.</p>
+<button class="nb" onclick="window.open('https://cyberwatchdaily.beehiiv.com/subscribe','_blank')">Subscribe Free →</button>
+</div>
+<div class="sc"><div class="st">About the Author</div>
+<p style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:0.75rem;"><strong style="color:var(--text);">E. Cab</strong> is a cybersecurity analyst covering threat intelligence, ransomware, and defensive operations.</p>
+<a href="/about.html" style="font-family:var(--mono);font-size:12px;color:var(--green);">Read full bio →</a>
+</div>
+<div class="sc"><div class="st">Recommended Tools</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordVPN</div><div style="font-size:11px;color:var(--text3);">Best-in-class VPN protection</div></div><a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" class="tb">70% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordPass</div><div style="font-size:11px;color:var(--text3);">Secure password manager</div></div><a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Bitwarden</div><div style="font-size:11px;color:var(--text3);">Open-source vault</div></div><a href="https://bitwarden.com" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">DeleteMe</div><div style="font-size:11px;color:var(--text3);">Remove your data</div></div><a href="https://joindeleteme.com/refer?coupon=DELETEME10" target="_blank" class="tb">10% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Aura</div><div style="font-size:11px;color:var(--text3);">Identity protection</div></div><a href="https://www.aura.com/" target="_blank" class="tb">Try Free</a></div>
+</div>
+<div class="sc"><div class="st">Security Hardware</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5 NFC</div><div style="font-size:11px;color:var(--text3);">Best hardware security key</div></div><a href="https://www.amazon.com/dp/B08DHL1YDL?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5C NFC</div><div style="font-size:11px;color:var(--text3);">USB-C + NFC version</div></div><a href="https://www.amazon.com/dp/B08F5D5X7T?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Privacy Screen</div><div style="font-size:11px;color:var(--text3);">Anti-spy laptop filter</div></div><a href="https://www.amazon.com/s?k=privacy+screen+filter+laptop&tag=cyberwatchdai-20" target="_blank" class="tb">Shop →</a></div>
+</div>
+</aside>
+</div>
+
+<footer><div class="fi">
+<div class="fl">[CyberWatch Daily]</div>
+<div class="fli">
+  <a href="/">Home</a>
+  <a href="/blog/">Blog</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+  <a href="/privacy-policy.html">Privacy</a>
+</div>
+<div class="fc">© 2026 CyberWatch Daily · cyberwatchdaily.net</div>
+</div></footer>
+
+</body>
+</html>

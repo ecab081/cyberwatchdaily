@@ -152,5 +152,12 @@
     "title": "Exchange OWA Zero-Day CVE-2026-145693: What Defenders Must Do",
     "storyTitle": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "storyUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "tradertraitors-fake-cita-lab-firm-fbi-alert-for-devops-teams-2026-12-18",
+    "title": "TraderTraitor's Fake 'CITA Lab' Firm: FBI Alert for DevOps Teams",
+    "storyTitle": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+    "storyUrl": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi"
   }
 ]
