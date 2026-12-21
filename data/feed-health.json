@@ -1,21 +1,20 @@
 {
-  "checkedAt": "2026-12-15T08:44:06.378Z",
+  "checkedAt": "2026-12-21T20:17:34.598Z",
   "error": null,
   "deadSources": [
-    "CoinDesk RSS",
-    "Iran Cyber Threats",
-    "Nation-State Advisories"
+    "Andreas Antonopoulos",
+    "CoinDesk RSS"
   ],
   "onFallback": [
     "Dark Reading",
     "Crypto Exploits & Hacks"
   ],
   "postClassification": {
-    "cybersecurity": 53,
-    "crypto": 32,
-    "quantum": 60,
-    "ai": 25,
-    "nationstate": 19
+    "cybersecurity": 55,
+    "crypto": 25,
+    "quantum": 63,
+    "ai": 24,
+    "nationstate": 28
   },
   "sources": [
     {
@@ -141,7 +140,7 @@
       "domain": "crypto",
       "url": "https://news.google.com/rss/search?q=%22Andreas+Antonopoulos%22+bitcoin+crypto+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 6,
+      "rawCount": 0,
       "type": "rss"
     },
     {
@@ -245,7 +244,7 @@
       "domain": "ai",
       "url": "https://news.google.com/rss/search?q=%22LLM+security%22+OR+%22AI+model%22+jailbreak+vulnerability+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 2,
+      "rawCount": 3,
       "type": "rss"
     },
     {
@@ -285,7 +284,7 @@
       "domain": "nationstate",
       "url": "https://news.google.com/rss/search?q=%22Iranian+hackers%22+OR+IRGC+cyber+OR+APT34+OR+MuddyWater+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 0,
+      "rawCount": 6,
       "type": "rss"
     },
     {
@@ -293,7 +292,7 @@
       "domain": "nationstate",
       "url": "https://news.google.com/rss/search?q=CISA+advisory+%22nation-state%22+OR+%22state-sponsored%22+cyberattack+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 0,
+      "rawCount": 4,
       "type": "rss"
     },
     {
