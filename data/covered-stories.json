@@ -159,5 +159,12 @@
     "title": "TraderTraitor's Fake 'CITA Lab' Firm: FBI Alert for DevOps Teams",
     "storyTitle": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
     "storyUrl": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "cve-2026-98432-linux-tcp-kernel-flaw-reachable-without-mptcp-2026-12-21",
+    "title": "CVE-2026-98432: Linux TCP Kernel Flaw Reachable Without MPTCP",
+    "storyTitle": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "storyUrl": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
   }
 ]

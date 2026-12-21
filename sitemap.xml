@@ -276,4 +276,10 @@
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://cyberwatchdaily.net/blog/cve-2026-98432-linux-tcp-kernel-flaw-reachable-without-mptcp-2026-12-21.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
