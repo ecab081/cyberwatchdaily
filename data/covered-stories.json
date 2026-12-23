@@ -166,5 +166,12 @@
     "title": "CVE-2026-98432: Linux TCP Kernel Flaw Reachable Without MPTCP",
     "storyTitle": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
     "storyUrl": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "acronis-cpanel-plugin-flaws-cve-2026-152070-and-152079-explo-2026-12-23",
+    "title": "Acronis cPanel Plugin Flaws CVE-2026-152070 and -152079 Exploited",
+    "storyTitle": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "storyUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
   }
 ]
