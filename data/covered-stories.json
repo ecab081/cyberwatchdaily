@@ -173,5 +173,12 @@
     "title": "Acronis cPanel Plugin Flaws CVE-2026-152070 and -152079 Exploited",
     "storyTitle": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
     "storyUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "mitel-micollab-exploited-flaws-misa-2026-0015-patch-and-hunt-2026-12-25",
+    "title": "Mitel MiCollab Exploited Flaws (MISA-2026-0015): Patch and Hunt",
+    "storyTitle": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "storyUrl": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
   }
 ]
