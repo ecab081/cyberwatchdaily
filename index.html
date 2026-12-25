@@ -1099,22 +1099,22 @@
       <a href="/blog/" style="font-family:var(--mono);font-size:12px;color:var(--green);">View all articles →</a>
     </div>
     <div id="blog-preview" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;">
+      <a href="/blog/mitel-micollab-exploited-flaws-misa-2026-0015-patch-and-hunt-2026-12-25.html" style="background:var(--surface);padding:1.5rem;display:block;text-decoration:none;border:1px solid var(--border);">
+        <div style="margin-bottom:8px;">
+          <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);text-transform:uppercase;">Threat Analysis</span>
+          <span style="font-family:var(--mono);font-size:10px;color:var(--text3);margin-left:8px;">December 25, 2026</span>
+        </div>
+        <div style="font-size:15px;font-weight:500;color:var(--text);margin-bottom:8px;line-height:1.4;">Mitel MiCollab Exploited Flaws (MISA-2026-0015): Patch and Hunt</div>
+        <div style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:10px;">Mitel has confirmed active exploitation of eight MiCollab and MiVoice Business SVI vulnerabilities. Several of them allow remote code execution, and some need no login. CISA added all eight to its KEV catalog on December 18, and web shells have been seen in the wild, so defenders should patch and hunt for compromise now.</div>
+        <span style="font-family:var(--mono);font-size:11px;color:var(--green);">Read article →</span>
+      </a>
       <a href="/blog/acronis-cpanel-plugin-flaws-cve-2026-152070-and-152079-explo-2026-12-23.html" style="background:var(--surface);padding:1.5rem;display:block;text-decoration:none;border:1px solid var(--border);">
         <div style="margin-bottom:8px;">
           <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);text-transform:uppercase;">Threat Analysis</span>
           <span style="font-family:var(--mono);font-size:10px;color:var(--text3);margin-left:8px;">December 23, 2026</span>
         </div>
         <div style="font-size:15px;font-weight:500;color:var(--text);margin-bottom:8px;line-height:1.4;">Acronis cPanel Plugin Flaws CVE-2026-152070 and -152079 Exploited</div>
-        <div style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:10px;">CISA added two Acronis Backup plugin flaws for cPanel and WHM (CVE-2026-152070 and CVE-2026-152079) to its KEV catalog after Acronis confirmed limited, targeted exploitation. Both give a low-privileged local user a path to higher privileges on Linux hosting servers. They are the third and fourth exploited flaws in this plugin since September, so hosting providers should patch and also check for prior compromise.</div>
-        <span style="font-family:var(--mono);font-size:11px;color:var(--green);">Read article →</span>
-      </a>
-      <a href="/blog/cve-2026-98432-linux-tcp-kernel-flaw-reachable-without-mptcp-2026-12-21.html" style="background:var(--surface);padding:1.5rem;display:block;text-decoration:none;border:1px solid var(--border);">
-        <div style="margin-bottom:8px;">
-          <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);text-transform:uppercase;">News Explainer</span>
-          <span style="font-family:var(--mono);font-size:10px;color:var(--text3);margin-left:8px;">December 21, 2026</span>
-        </div>
-        <div style="font-size:15px;font-weight:500;color:var(--text);margin-bottom:8px;line-height:1.4;">CVE-2026-98432: Linux TCP Kernel Flaw Reachable Without MPTCP</div>
-        <div style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:10px;">Google Project Zero's Jann Horn triggered the critical Linux kernel flaw CVE-2026-98432 over one ordinary IPv4 TCP connection. That removes the 'MPTCP...</div>
+        <div style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:10px;">CISA added two Acronis Backup plugin flaws for cPanel and WHM (CVE-2026-152070 and CVE-2026-152079) to its KEV catalog after Acronis confirmed limited...</div>
         <span style="font-family:var(--mono);font-size:11px;color:var(--green);">Read article →</span>
       </a>
     </div>
@@ -1176,18 +1176,18 @@
 <script type="text/plain" id="blog-preview-data">
   var posts = [
     {
+      title: "Mitel MiCollab Exploited Flaws (MISA-2026-0015): Patch and Hunt",
+      category: "Threat Analysis",
+      url: "/blog/mitel-micollab-exploited-flaws-misa-2026-0015-patch-and-hunt-2026-12-25.html",
+      date: "December 25, 2026",
+      excerpt: "Mitel has confirmed active exploitation of eight MiCollab and MiVoice Business SVI vulnerabilities. Several of them allow remote code execution, and s..."
+    },
+    {
       title: "Acronis cPanel Plugin Flaws CVE-2026-152070 and -152079 Exploited",
       category: "Threat Analysis",
       url: "/blog/acronis-cpanel-plugin-flaws-cve-2026-152070-and-152079-explo-2026-12-23.html",
       date: "December 23, 2026",
       excerpt: "CISA added two Acronis Backup plugin flaws for cPanel and WHM (CVE-2026-152070 and CVE-2026-152079) to its KEV catalog after Acronis confirmed limited..."
-    },
-    {
-      title: "CVE-2026-98432: Linux TCP Kernel Flaw Reachable Without MPTCP",
-      category: "News Explainer",
-      url: "/blog/cve-2026-98432-linux-tcp-kernel-flaw-reachable-without-mptcp-2026-12-21.html",
-      date: "December 21, 2026",
-      excerpt: "Google Project Zero's Jann Horn triggered the critical Linux kernel flaw CVE-2026-98432 over one ordinary IPv4 TCP connection. That removes the 'MPTCP..."
     }
   ];
 </script>
