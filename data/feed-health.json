@@ -1,19 +1,22 @@
 {
-  "checkedAt": "2026-12-21T20:17:34.598Z",
+  "checkedAt": "2026-12-28T21:33:34.433Z",
   "error": null,
   "deadSources": [
     "Andreas Antonopoulos",
-    "CoinDesk RSS"
+    "CoinDesk RSS",
+    "LLM Security"
   ],
   "onFallback": [
     "Dark Reading",
-    "Crypto Exploits & Hacks"
+    "The Block",
+    "Crypto Exploits & Hacks",
+    "Mandiant / Google Threat Intelligence"
   ],
   "postClassification": {
-    "cybersecurity": 55,
-    "crypto": 25,
-    "quantum": 63,
-    "ai": 24,
+    "cybersecurity": 50,
+    "crypto": 29,
+    "quantum": 61,
+    "ai": 20,
     "nationstate": 28
   },
   "sources": [
@@ -100,14 +103,14 @@
       "domain": "cybersecurity",
       "url": "https://news.google.com/rss/search?q=site:darkreading.com+when:3d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": true,
-      "rawCount": 6,
+      "rawCount": 1,
       "type": "rss"
     },
     {
       "name": "The Block",
       "domain": "crypto",
-      "url": "https://www.theblock.co/rss.xml",
-      "usedFallback": false,
+      "url": "https://news.google.com/rss/search?q=site:theblock.co+(hack+OR+exploit+OR+breach+OR+drained)+when:7d&hl=en-US&gl=US&ceid=US:en",
+      "usedFallback": true,
       "rawCount": 6,
       "type": "rss"
     },
@@ -244,7 +247,7 @@
       "domain": "ai",
       "url": "https://news.google.com/rss/search?q=%22LLM+security%22+OR+%22AI+model%22+jailbreak+vulnerability+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 3,
+      "rawCount": 0,
       "type": "rss"
     },
     {
@@ -292,7 +295,7 @@
       "domain": "nationstate",
       "url": "https://news.google.com/rss/search?q=CISA+advisory+%22nation-state%22+OR+%22state-sponsored%22+cyberattack+when:14d&hl=en-US&gl=US&ceid=US:en",
       "usedFallback": false,
-      "rawCount": 4,
+      "rawCount": 3,
       "type": "rss"
     },
     {
@@ -306,8 +309,8 @@
     {
       "name": "Mandiant / Google Threat Intelligence",
       "domain": "nationstate",
-      "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-      "usedFallback": false,
+      "url": "https://news.google.com/rss/search?q=site:cloud.google.com/blog/topics/threat-intelligence+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "usedFallback": true,
       "rawCount": 1,
       "type": "rss"
     },
