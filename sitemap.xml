@@ -300,4 +300,10 @@
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://cyberwatchdaily.net/blog/litellm-proxy-flaws-any-virtual-key-can-become-admin-2026-12-30.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
