@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olga Evstratova, NoName057(16), DDoSia: What SOCs Should Do - CyberWatch Daily</title>
+<meta name="description" content="German police seek Olga Evstratova over alleged DDoSia development for NoName057(16). What's confirmed, how DDoSia works, and how SOCs can detect and defend.">
+<link rel="canonical" href="https://cyberwatchdaily.net/blog/olga-evstratova-noname05716-ddosia-what-socs-should-do-2027-01-01.html">
+<meta property="og:title" content="Olga Evstratova, NoName057(16), DDoSia: What SOCs Should Do">
+<meta property="og:description" content="Germany's BKA is publicly seeking Olga Evstratova, a 23-year-old Russian national suspected of helping develop DDoSia, the crowdsourced DDoS tool used by NoName057(16). The wanted notice changes little about the technical threat. It does confirm the group is still active and still being pursued, and it shows defenders what to monitor.">
+<meta property="og:url" content="https://cyberwatchdaily.net/blog/olga-evstratova-noname05716-ddosia-what-socs-should-do-2027-01-01.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CyberWatch Daily">
+<meta property="og:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Olga Evstratova, NoName057(16), DDoSia: What SOCs Should Do">
+<meta name="twitter:description" content="Germany's BKA is publicly seeking Olga Evstratova, a 23-year-old Russian national suspected of helping develop DDoSia, the crowdsourced DDoS tool used by NoName057(16). The wanted notice changes little about the technical threat. It does confirm the group is still active and still being pursued, and it shows defenders what to monitor.">
+<meta name="twitter:image" content="https://cyberwatchdaily.net/social-card.png">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Olga Evstratova, NoName057(16), DDoSia: What SOCs Should Do","description":"Germany's BKA is publicly seeking Olga Evstratova, a 23-year-old Russian national suspected of helping develop DDoSia, the crowdsourced DDoS tool used by NoName057(16). The wanted notice changes little about the technical threat. It does confirm the group is still active and still being pursued, and it shows defenders what to monitor.","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","name":"E. Cab","jobTitle":"Cybersecurity Analyst","url":"https://cyberwatchdaily.net/about.html"},"publisher":{"@type":"Organization","name":"CyberWatch Daily","url":"https://cyberwatchdaily.net"},"mainEntityOfPage":"https://cyberwatchdaily.net/blog/olga-evstratova-noname05716-ddosia-what-socs-should-do-2027-01-01.html"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6298202092368819" crossorigin="anonymous"></script>
+<style>
+:root{--bg:#080c0f;--bg2:#0d1317;--bg3:#121920;--surface:#161e26;--surface2:#1c2730;--border:rgba(0,255,136,0.12);--border2:rgba(0,255,136,0.25);--green:#00ff88;--green-dark:#003d1f;--text:#e0edd6;--text2:#7a9e8a;--text3:#3d5a47;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Sans",sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--green);text-decoration:none;}a:hover{text-decoration:underline;}
+header{border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;background:rgba(8,12,15,0.97);backdrop-filter:blur(12px);z-index:100;}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;}
+.logo{font-family:var(--mono);font-size:17px;font-weight:600;color:var(--green);display:flex;align-items:center;gap:8px;}
+.live-dot{width:7px;height:7px;background:var(--green);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+nav{display:flex;gap:1.5rem;font-family:var(--mono);font-size:12px;}nav a{color:var(--text2);}nav a:hover{color:var(--green);text-decoration:none;}
+.layout{max-width:1100px;margin:0 auto;padding:2rem;display:grid;grid-template-columns:1fr 280px;gap:2.5rem;}
+.back{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;color:var(--text3);margin-bottom:1.5rem;}
+.back:hover{color:var(--green);text-decoration:none;}
+.article-header{margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid var(--border);}
+.meta{display:flex;gap:10px;align-items:center;margin-bottom:1rem;flex-wrap:wrap;}
+.cat{font-family:var(--mono);font-size:10px;padding:3px 10px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);text-transform:uppercase;}
+.date{font-family:var(--mono);font-size:11px;color:var(--text3);}
+.rt{font-family:var(--mono);font-size:11px;color:var(--text3);}
+h1{font-family:var(--mono);font-size:clamp(20px,3vw,30px);font-weight:600;line-height:1.3;margin-bottom:1rem;}
+.excerpt{font-size:16px;color:var(--text2);line-height:1.8;padding:1.25rem 1.5rem;background:var(--bg2);border-left:3px solid var(--green);margin-bottom:1.5rem;}
+.author-byline{display:flex;align-items:center;gap:12px;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);margin-bottom:1.5rem;}
+.author-avatar-sm{width:40px;height:40px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-byline-info{font-size:13px;}
+.author-byline-name{color:var(--text);font-weight:500;}
+.author-byline-name a{color:var(--text);}.author-byline-name a:hover{color:var(--green);text-decoration:none;}
+.author-byline-title{color:var(--text3);font-family:var(--mono);font-size:11px;margin-top:2px;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem;}
+.content h2{font-family:var(--mono);font-size:19px;font-weight:500;margin:2.5rem 0 1rem;padding-bottom:0.5rem;border-bottom:1px solid var(--border);color:var(--text);}
+.content h3{font-family:var(--mono);font-size:15px;font-weight:500;margin:1.75rem 0 0.75rem;color:var(--green);}
+.content p{color:var(--text2);margin-bottom:1.4rem;line-height:1.85;font-size:15px;}
+.content ul,.content ol{color:var(--text2);padding-left:1.5rem;margin-bottom:1.4rem;font-size:15px;}
+.content li{margin-bottom:0.6rem;line-height:1.75;}
+.content strong{color:var(--text);font-weight:500;}
+.content em{color:var(--text2);font-style:italic;}
+.content a{color:var(--green);}
+.content pre{background:var(--bg2);border:1px solid var(--border);padding:1rem;overflow-x:auto;margin:0 0 1.4rem;}
+.content code{font-family:var(--mono);font-size:13px;color:var(--text);}
+.content blockquote{border-left:3px solid var(--green);padding:1rem 1.25rem;background:var(--bg2);margin:1.5rem 0;color:var(--text2);font-style:italic;}
+.author-bio-box{background:var(--bg2);border:1px solid var(--border);padding:1.5rem;margin:2.5rem 0;display:flex;gap:1.25rem;align-items:flex-start;}
+.author-bio-box .avatar{width:56px;height:56px;background:var(--green-dark);border:1px solid var(--border2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:18px;font-weight:600;color:var(--green);flex-shrink:0;}
+.author-bio-box h4{font-family:var(--mono);font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px;}
+.author-bio-box .role{font-family:var(--mono);font-size:11px;color:var(--green);margin-bottom:8px;}
+.author-bio-box p{color:var(--text2);font-size:13px;line-height:1.7;margin:0;}
+.cta{background:var(--bg2);border:1px solid var(--border2);padding:1.5rem;margin:2.5rem 0;}
+.cta p{color:var(--text2);font-size:14px;margin-bottom:1rem;line-height:1.7;}
+.cta-btn{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:600;padding:9px 20px;background:var(--green);color:#000;margin-right:8px;margin-bottom:6px;}
+.cta-btn:hover{background:#fff;text-decoration:none;}
+.sidebar{display:flex;flex-direction:column;gap:1.5rem;}
+.sc{background:var(--surface);border:1px solid var(--border);padding:1.25rem;}
+.st{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--text3);margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border);}
+.tl{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:13px;}
+.tl:last-child{border-bottom:none;padding-bottom:0;}
+.tb{font-family:var(--mono);font-size:10px;padding:2px 6px;background:var(--green-dark);color:var(--green);border:1px solid var(--border2);}
+.nb{width:100%;background:var(--green);color:#000;font-family:var(--mono);font-size:12px;font-weight:600;padding:10px;border:none;cursor:pointer;}
+.nb:hover{background:#fff;}
+footer{border-top:1px solid var(--border);padding:1.5rem 2rem;margin-top:2rem;}
+.fi{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.fl{font-family:var(--mono);font-size:14px;color:var(--green);}
+.fli{display:flex;gap:1rem;font-family:var(--mono);font-size:11px;}
+.fli a{color:var(--text3);}.fli a:hover{color:var(--green);text-decoration:none;}
+.fc{font-family:var(--mono);font-size:11px;color:var(--text3);}
+@media(max-width:768px){.layout{grid-template-columns:1fr;}.sidebar{display:none;}nav{display:none;}}
+</style>
+</head>
+<body>
+
+<header><div class="header-inner">
+<a href="/" class="logo"><div class="live-dot"></div>[CyberWatch Daily]</a>
+<nav>
+  <a href="/">News</a>
+  <a href="/blog/">Blog</a>
+  <a href="/tools.html">Tools</a>
+  <a href="/best-vpn-2026.html">VPN Guide</a>
+  <a href="/#newsletter">Newsletter</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</nav>
+</div></header>
+
+<div class="layout">
+<article>
+<a href="/blog/" class="back">← Back to Blog</a>
+<div class="article-header">
+<div class="meta"><span class="cat">News Explainer</span><span class="date">January 1, 2027</span><span class="rt">10 min read</span></div>
+<h1>Olga Evstratova, NoName057(16), DDoSia: What SOCs Should Do</h1>
+<div class="excerpt">Germany's BKA is publicly seeking Olga Evstratova, a 23-year-old Russian national suspected of helping develop DDoSia, the crowdsourced DDoS tool used by NoName057(16). The wanted notice changes little about the technical threat. It does confirm the group is still active and still being pursued, and it shows defenders what to monitor.</div>
+<div class="author-byline">
+  <div class="author-avatar-sm">EC</div>
+  <div class="author-byline-info">
+    <div class="author-byline-name"><a href="/about.html">E. Cab</a></div>
+    <div class="author-byline-title">Cybersecurity Analyst · CyberWatch Daily</div>
+  </div>
+</div>
+<div class="tags"><span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">NoName057(16)</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">DDoSia</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">Olga Evstratova</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">DDoS</span> <span style="font-family:var(--mono);font-size:10px;padding:2px 8px;background:var(--bg3);color:var(--text3);border:1px solid var(--border);">Hacktivism</span></div>
+</div>
+<div class="content">
+<p>German authorities have put a face on one of the people allegedly behind the software that pro-Russian hacktivists use to knock public-sector websites offline. The notice is a law-enforcement development, not a new vulnerability. There is no CVE, no patch and no new malware family. For a SOC, the useful part is the tooling and tradecraft around DDoSia, which are well documented and still in use.</p>
+
+<h2>What happened</h2>
+<p>The Bundeskriminalamt (BKA) and prosecutors in Frankfurt are searching for <strong>Olga Evstratova</strong>, 23, a Russian national. <a href="https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716/">Hackread reported</a> that investigators suspect she helped develop DDoSia, the attack software of the pro-Russian group NoName057(16). The same report says investigators associate her with alleged activity between 28 June and 6 October 2023. Other coverage says she used the handle &quot;olechochek&quot; and reportedly also &quot;olenka&quot;.</p>
+<p>Per reporting that cites the BKA, the suspected offences are:</p>
+<ul>
+<li>participation in a foreign criminal organisation;</li>
+<li>aiding and abetting the operation of a criminal trading platform on the internet;</li>
+<li>aiding and abetting computer sabotage.</li>
+</ul>
+<p>Investigators believe she is in Russia, possibly Moscow. Police are asking the public for information on online profiles and chat channels she may run. Four other suspects are named in the same appeal: Andrej Stanislavovich Avrosimov, Mihail Evgenyevich Burlakov, Maxim Lupin and Andrey Muravyov.</p>
+<h3>Background: the July 2025 takedown</h3>
+<p>This appeal follows a larger action. In July 2025, Europol and Eurojust coordinated <strong>Operation Eastwood</strong>. It ran from 14 to 17 July and took down <a href="https://www.europol.europa.eu/media-press/newsroom/news/global-operation-targets-noname05716-pro-russian-cybercrime-network">a major part of NoName057(16)'s central infrastructure</a>. Reporting on the operation describes:</p>
+<ul>
+<li>more than 100 servers disrupted worldwide;</li>
+<li>two arrests and seven arrest warrants;</li>
+<li>six German warrants for suspects living in Russia, two of them described as the main instigators;</li>
+<li>German prosecutors' estimate that the group recruited more than 4,000 volunteers via Telegram.</li>
+</ul>
+<p>A US Justice Department release also describes DDoSia as relying on network infrastructure <a href="https://www.justice.gov/usao-cdca/pr/justice-department-announces-actions-combat-two-russian-state-sponsored-cyber-criminal">created by employees of CISM</a>. It says the group recruited volunteers worldwide to run the tool against targets chosen by the leaders. Swiss reporting notes that public material does not show whether Evstratova took part in the July 2025 operations.</p>
+<h3>What is not confirmed</h3>
+<p>Some headlines tie her to supermarket freezer and refrigeration outages in Europe. Public reporting does not establish that link. Coverage of the French investigation says France attributed the October refrigeration attacks to an Iranian unit (Shahid Kaveh), not NoName057(16). Hackread also notes that Swiss authorities have not conclusively linked her or the group to the incidents it mentions. Treat the freezer story as unproven for this suspect. The BKA's stated allegation concerns DDoS activity and DDoSia development.</p>
+
+<h2>Who is affected</h2>
+<p>No product or version is affected, because nothing here is a software flaw. Exposure depends on whether NoName057(16) picks your organisation or country as a target.</p>
+<ul>
+<li><strong>Regions:</strong> European countries that back Ukraine, plus NATO states generally. Reporting on the 2025 takedown cites attacks on Swedish authorities and banks, on more than 250 German companies and institutions, and on a NATO meeting in the Netherlands. Swiss authorities say more than 200 Swiss websites were targeted. UK coverage lists local councils such as Salford, Bury, Trafford, Tameside and Middlesbrough.</li>
+<li><strong>Sectors:</strong> government, local authorities, transport, banking and other public-facing services. Reporting on the German case mentions critical-infrastructure firms and government agencies among the victims.</li>
+<li><strong>Scale:</strong> victim totals for the 2023 window tied to Evstratova are not public. Broad group-level figures exist, such as 4,000+ volunteers, but they do not break down by suspect or by month.</li>
+<li><strong>Recent activity:</strong> <a href="https://cyberpress.org/hacktivists-target-critical-infrastructure">one recent analysis</a> says NoName057(16) kept running campaigns in 2026 after the takedown. It says the group and the allied Z-Pentest coalition have also claimed access to industrial and building control systems. That analysis cautions that such claims do not necessarily show that equipment settings were changed or services disrupted.</li>
+</ul>
+<p>DDoS impact is usually availability loss, not data theft. Public reporting does not indicate that DDoSia itself steals data.</p>
+
+<h2>How the attack works</h2>
+<p>DDoSia is a crowdsourced flooding tool. NoName057(16) recruits supporters on Telegram. Those supporters download the client and run it on their own machines. The client pulls a target list from the group's command-and-control (C2) servers and generates traffic against those targets. The group rewards participants with cryptocurrency payments and leaderboard-style recognition, according to Europol. That makes the source of attack traffic a set of ordinary volunteer IP addresses, often residential, rather than a compromised botnet.</p>
+<h3>Client and C2 behaviour (public research)</h3>
+<p>Sekoia's 2023 reverse engineering, later corroborated by Recorded Future and others, describes the following.</p>
+<ul>
+<li>The client is written in Go and ships for several operating systems.</li>
+<li>It registers with the C2 using <code>POST /client/login</code> and then calls <code>GET /client/get_targets</code>.</li>
+<li>The target list comes back encrypted with AES-GCM and is decrypted locally. The decrypted JSON has <code>targets</code> and <code>randoms</code> keys. Targets carry parameters such as host, port and request type.</li>
+<li>Requests use the default <code>Go-http-client/1.1</code> user agent and custom headers such as <code>Client-Hash</code> and <code>User-Hash</code>. The user hash is a bcrypt-style string.</li>
+<li>The client reports its work back through a <code>set_attack_count</code> endpoint.</li>
+</ul>
+<p>A later public analysis of a November 2024 build, from the Deepfield public-research repository, describes a Go 1.22 client that is packed with garble. It reports C2 traffic over plaintext HTTP, a domain generation algorithm using .info and .live domains, and added raw-packet (Layer 3/4) and HTTP/3-over-QUIC flood engines. The same write-up says the HTTP/2 floods are ordinary GET requests and not the Rapid Reset technique (CVE-2023-44487). That is a single researcher write-up, so treat its build-level details as unverified by a second source.</p>
+<h3>MITRE ATT&amp;CK mapping</h3>
+<ul>
+<li><strong>T1498</strong> Network Denial of Service, and <strong>T1498.001</strong> Direct Network Flood: for the Layer 3/4 floods (for example UDP).</li>
+<li><strong>T1499</strong> Endpoint Denial of Service, and <strong>T1499.002</strong> Service Exhaustion Flood: for HTTP GET and POST floods against web services.</li>
+<li><strong>T1071.001</strong> Application Layer Protocol: Web Protocols: for client-to-C2 traffic over HTTP.</li>
+<li><strong>T1573.001</strong> Encrypted Channel: Symmetric Cryptography: for the AES-GCM protection of the target list.</li>
+<li><strong>T1568.002</strong> Dynamic Resolution: Domain Generation Algorithms: reported in the 2024 build analysis only.</li>
+</ul>
+<p>These techniques describe the tool, not anything Evstratova is proven to have done. The ATT&amp;CK mapping is the analyst's, not from the BKA.</p>
+<h3>IOCs and CVEs</h3>
+<ul>
+<li><strong>CVEs:</strong> none associated with this announcement. DDoSia does not depend on a vulnerability.</li>
+<li><strong>IOCs:</strong> the BKA notice, as reported, contains no technical indicators. The C2 paths and header patterns above are behavioural. Specific C2 IPs and domains rotate quickly and many were seized or disrupted in 2025. One well-known example from Sekoia's 2023 work, 94[.]140.114[.]239, is historical. Do not rely on old IPs for blocking. Use current feeds from your threat-intel provider or from Europol, Shadowserver or abuse.ch if available.</li>
+</ul>
+
+<h2>Detection guidance for defenders</h2>
+<p>There are two detection problems. One is inbound: spotting a DDoSia-driven flood while it happens. The other is outbound: finding a host inside your network that is running the client, for example because an employee or contractor joined the campaign.</p>
+<h3>Inbound (you are the target)</h3>
+<ul>
+<li>Look for sudden surges of requests against a small set of URLs from many distinct, mostly residential IP addresses. Requests that are repetitive, cache-busting or randomised in path or query string fit the DDoSia pattern described by researchers.</li>
+<li>Check CDN or WAF logs for high request rates with default or uniform client signatures. Spikes should line up with hacktivist claims on Telegram, which often name targets shortly before or during an attack.</li>
+<li>Watch for a mix of HTTP/2, HTTP/3 and TCP or UDP volumetric traffic. A November 2024 build analysis reports support for all of these, although Recorded Future's earlier analysis saw a strong preference for TCP-based floods.</li>
+</ul>
+<h3>Outbound (a host inside your network runs the client)</h3>
+<p>Search proxy, firewall or secure web gateway logs for the published C2 request pattern:</p>
+<pre><code>// KQL (Microsoft Sentinel, CommonSecurityLog from proxy/NGFW with URL logging)
+CommonSecurityLog
+| where TimeGenerated &gt; ago(30d)
+| where RequestURL has_any ('/client/get_targets', '/client/login', '/client/set_attack_count')
+| where RequestClientApplication has 'Go-http-client'
+| summarize Hits=count(), FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated)
+    by SourceIP, DestinationIP, DestinationHostName, RequestURL
+| order by Hits desc</code></pre>
+<p>This finds internal hosts calling the documented DDoSia C2 paths with a Go default user agent. Expect few false positives, but plain-HTTP inspection is required and TLS-wrapped variants will not match.</p>
+<p>Supporting checks:</p>
+<ul>
+<li>In EDR, look for unsigned Go binaries launched from user-writable paths (Downloads, Temp, Desktop) that open many short-lived outbound connections to a few destinations, especially a single process creating connection bursts over several ports.</li>
+<li>Flag egress volume anomalies: a workstation sending sustained high packet rates to external hosts it has never contacted.</li>
+<li>Look for DNS lookups of high-entropy .info or .live domains from a single host, which may indicate DGA behaviour in some builds. Treat this as a weak signal alone.</li>
+<li>Check for web or Telegram access by users who should not be using it, if your policy allows that telemetry. Telegram use alone proves nothing.</li>
+</ul>
+
+<h2>Mitigation and response</h2>
+<ol>
+<li><strong>Confirm your DDoS posture now.</strong> Make sure public-facing sites sit behind a CDN or scrubbing service with L3/L4 and L7 protection. Confirm your on-call contact and escalation path with the provider before an attack, not during one.</li>
+<li><strong>Tune rate limiting and WAF rules.</strong> Apply per-IP and per-URL limits on expensive endpoints such as search, login and report generation. Enable bot challenges on them. Keep a static, cached fallback for your home page and essential service information.</li>
+<li><strong>Reduce origin exposure.</strong> Restrict origin servers to CDN or scrubbing-provider address ranges so attackers cannot bypass protection by hitting the origin directly.</li>
+<li><strong>Harden the basics of availability.</strong> Check connection limits, timeouts and HTTP/2 and HTTP/3 settings on load balancers and reverse proxies. Make sure logging does not itself become a bottleneck under load. Patch edge software as usual, although this story involves no specific patch.</li>
+<li><strong>Add outbound controls.</strong> Block or alert on the C2 request pattern above at the proxy. Restrict unmanaged software execution on endpoints (application control). Make acceptable-use policy explicit about participating in hacktivist tooling, since the client is volunteer-run.</li>
+<li><strong>Prepare a communications plan.</strong> Hacktivist DDoS is largely aimed at publicity. Have a short public status statement ready for a web outage, and make clear to leadership that an availability incident is not the same as a breach.</li>
+<li><strong>Separate DDoS from intrusion.</strong> Hacktivist groups sometimes run DDoS alongside other activity, and recent reporting says allied groups claim industrial-control access. Treat internet-exposed OT, HMI and building-management interfaces as a separate exposure: remove them from the internet, require VPN and MFA, and change default credentials. Those are claims that are not always verified.</li>
+<li><strong>Report incidents.</strong> Share attack details with your national CERT or the relevant law-enforcement cyber unit. Public appeals like this one depend on victim reports to build cases.</li>
+</ol>
+
+<h2>FAQ</h2>
+<h3>Does Evstratova's wanted notice mean DDoSia is gone?</h3>
+<p>No. Operation Eastwood removed a large share of the server infrastructure in July 2025, but public analysis says NoName057(16) continued campaigns in 2026. An appeal for one alleged developer says nothing about whether the tool has been taken offline.</p>
+<h3>Is she proven to have written DDoSia?</h3>
+<p>No. German authorities describe her as a suspect. No conviction has been reported, and she is believed to be in Russia, where extradition is unlikely. Reports place her alleged activity between June and October 2023.</p>
+<h3>Was she behind the European supermarket freezer attacks?</h3>
+<p>Public reporting does not support that. Some headlines make the link, but French authorities reportedly attributed the refrigeration attacks to an Iranian unit, and the BKA's stated allegations concern DDoS activity and DDoSia development.</p>
+
+<h2>Bottom line</h2>
+<p>This is a law-enforcement update, not a new threat. It matters mostly as a reminder that NoName057(16) remains active and that its tooling is well understood, so defenders can act on it. Organisations in Ukraine-supporting countries, especially public-sector and transport operators, should verify their DDoS protection and add the C2-path detection above. Other teams can treat this as low priority.</p>
+<p style="font-family:var(--mono);font-size:12px;color:var(--text3);margin-top:2rem;padding-top:1rem;border-top:1px solid var(--border);">Original reporting: <a href="https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716/" target="_blank" rel="nofollow noopener">Hackread</a></p>
+</div>
+
+<div class="author-bio-box">
+  <div class="avatar">EC</div>
+  <div>
+    <h4><a href="/about.html" style="color:var(--text);text-decoration:none;">E. Cab</a></h4>
+    <div class="role">Cybersecurity Analyst, CyberWatch Daily</div>
+    <p>Cybersecurity professional with hands-on experience in defensive operations, threat intelligence, and incident response. Covers ransomware, phishing, nation-state threats, and practical security guidance for individuals and organizations.</p>
+  </div>
+</div>
+
+<div class="cta">
+<p><strong>Protect yourself with tools recommended by cybersecurity professionals:</strong><br>
+The tools below are independently selected based on security audits, transparency, and real-world effectiveness.</p>
+<a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" rel="noopener" class="cta-btn">Get NordVPN — 70% Off</a>
+<a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" rel="noopener" class="cta-btn">Try NordPass Free</a>
+<a href="https://bitwarden.com" target="_blank" rel="noopener" class="cta-btn">Try Bitwarden Free</a>
+</div>
+</article>
+
+<aside class="sidebar">
+<div class="sc"><div class="st">Daily Newsletter</div>
+<p style="font-size:13px;color:var(--text2);margin-bottom:1rem;line-height:1.6;">Get daily threat intelligence delivered to your inbox every morning. Free, no spam.</p>
+<button class="nb" onclick="window.open('https://cyberwatchdaily.beehiiv.com/subscribe','_blank')">Subscribe Free →</button>
+</div>
+<div class="sc"><div class="st">About the Author</div>
+<p style="font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:0.75rem;"><strong style="color:var(--text);">E. Cab</strong> is a cybersecurity analyst covering threat intelligence, ransomware, and defensive operations.</p>
+<a href="/about.html" style="font-family:var(--mono);font-size:12px;color:var(--green);">Read full bio →</a>
+</div>
+<div class="sc"><div class="st">Recommended Tools</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordVPN</div><div style="font-size:11px;color:var(--text3);">Best-in-class VPN protection</div></div><a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=144963&url_id=902" target="_blank" class="tb">70% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">NordPass</div><div style="font-size:11px;color:var(--text3);">Secure password manager</div></div><a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=144963&url_id=9356" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Bitwarden</div><div style="font-size:11px;color:var(--text3);">Open-source vault</div></div><a href="https://bitwarden.com" target="_blank" class="tb">Free</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">DeleteMe</div><div style="font-size:11px;color:var(--text3);">Remove your data</div></div><a href="https://joindeleteme.com/refer?coupon=DELETEME10" target="_blank" class="tb">10% Off</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Aura</div><div style="font-size:11px;color:var(--text3);">Identity protection</div></div><a href="https://www.aura.com/" target="_blank" class="tb">Try Free</a></div>
+</div>
+<div class="sc"><div class="st">Security Hardware</div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5 NFC</div><div style="font-size:11px;color:var(--text3);">Best hardware security key</div></div><a href="https://www.amazon.com/dp/B08DHL1YDL?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">YubiKey 5C NFC</div><div style="font-size:11px;color:var(--text3);">USB-C + NFC version</div></div><a href="https://www.amazon.com/dp/B08F5D5X7T?tag=cyberwatchdai-20" target="_blank" class="tb">Buy →</a></div>
+<div class="tl"><div><div style="color:var(--text);font-weight:500;font-size:13px;">Privacy Screen</div><div style="font-size:11px;color:var(--text3);">Anti-spy laptop filter</div></div><a href="https://www.amazon.com/s?k=privacy+screen+filter+laptop&tag=cyberwatchdai-20" target="_blank" class="tb">Shop →</a></div>
+</div>
+</aside>
+</div>
+
+<footer><div class="fi">
+<div class="fl">[CyberWatch Daily]</div>
+<div class="fli">
+  <a href="/">Home</a>
+  <a href="/blog/">Blog</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+  <a href="/privacy-policy.html">Privacy</a>
+</div>
+<div class="fc">© 2026 CyberWatch Daily · cyberwatchdaily.net</div>
+</div></footer>
+
+</body>
+</html>

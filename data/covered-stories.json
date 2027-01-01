@@ -194,5 +194,12 @@
     "title": "LiteLLM Proxy Flaws: Any Virtual Key Can Become Admin",
     "storyTitle": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
     "storyUrl": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "olga-evstratova-noname05716-ddosia-what-socs-should-do-2027-01-01",
+    "title": "Olga Evstratova, NoName057(16), DDoSia: What SOCs Should Do",
+    "storyTitle": "German Police Hunt Russian Hacker Olga Evstratova Linked to NoName057(16)",
+    "storyUrl": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716/"
   }
 ]
